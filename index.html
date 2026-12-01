@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoForge Global AI — Brasil (BRL) & Exterior (USD)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+  <div id="loginBox" class="min-h-screen flex items-center justify-center p-4">
+    <form id="loginForm" class="w-full max-w-md bg-zinc-900 border border-zinc-800 rounded-2xl p-6 space-y-4">
+      <h1 class="text-xl font-bold text-white">AutoForge Global AI</h1>
+      <p class="text-xs text-zinc-400">Painel Real — Brasil (BRL) + Marketplaces Estrangeiros (USD)</p>
+      <input id="email" type="email" required placeholder="E-mail administrador" class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+      <input id="pass" type="password" required placeholder="Senha" class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-3.5 py-2.5 text-sm text-white" />
+      <p id="err" class="text-xs text-red-400 hidden">Credenciais invalidas.</p>
+      <button type="submit" class="w-full py-3 rounded-xl bg-emerald-500 text-zinc-950 font-bold text-sm">Entrar no Painel Global</button>
+    </form>
+  </div>
+
+  <div id="appBox" class="hidden max-w-6xl mx-auto p-4 space-y-5">
+    <header class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800 pb-4">
+      <div>
+        <h1 class="text-lg font-bold text-white">AutoForge Global AI — Vendas Brasil (BRL) & Exterior (USD)</h1>
+        <p id="metaInfo" class="text-xs text-zinc-400">Sincronizando dados reais...</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
+          PIX BR: 47996447269
+        </span>
+        <button onclick="logout()" class="px-3 py-1.5 rounded-xl bg-zinc-800 text-xs">Sair</button>
+      </div>
+    </header>
+
+    <div class="grid md:grid-cols-3 gap-3 text-xs">
+      <div class="p-4 rounded-2xl bg-zinc-900 border border-zinc-800">
+        <span class="text-zinc-400 block mb-1">Gumroad (EUA / Global USD)</span>
+        <strong id="stGumroad" class="text-emerald-400">Verificando...</strong>
+      </div>
+      <div class="p-4 rounded-2xl bg-zinc-900 border border-zinc-800">
+        <span class="text-zinc-400 block mb-1">Lemon Squeezy (Global USD/EUR)</span>
+        <strong id="stLemon" class="text-sky-400">Verificando...</strong>
+      </div>
+      <div class="p-4 rounded-2xl bg-zinc-900 border border-zinc-800">
+        <span class="text-zinc-400 block mb-1">Kiwify (Brasil BRL -> PIX)</span>
+        <strong id="stKiwify" class="text-amber-400">Verificando...</strong>
+      </div>
+    </div>
+
+    <div id="listaProdutos" class="grid md:grid-cols-2 gap-4"></div>
+  </div>
+
+  <script>
+    const ADMIN_EMAIL = "adevairn576@gmail.com";
+    const ADMIN_PASS = "923616An!";
+
+    function checkAuth() {
+      if (localStorage.getItem("af_global_auth") === "true") {
+        document.getElementById("loginBox").classList.add("hidden");
+        document.getElementById("appBox").classList.remove("hidden");
+        carregarDadosReais();
+      }
+    }
+
+    document.getElementById("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const em = document.getElementById("email").value.trim().toLowerCase();
+      const pw = document.getElementById("pass").value;
+      if (em === ADMIN_EMAIL && pw === ADMIN_PASS) {
+        localStorage.setItem("af_global_auth", "true");
+        checkAuth();
+      } else {
+        document.getElementById("err").classList.remove("hidden");
+      }
+    });
+
+    function logout() {
+      localStorage.removeItem("af_global_auth");
+      location.reload();
+    }
+
+    async function carregarDadosReais() {
+      try {
+        const res = await fetch("./dados_painel.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Aguardando primeira execucao.");
+        const data = await res.json();
+
+        document.getElementById("metaInfo").textContent =
+          `Ultima execucao (09h / 18h BRT): ${data.ultima_atualizacao_brt || "Aguardando"} | Total de produtos bilingues: ${data.produtos.length}`;
+        
+        const integ = data.integracoes || {};
+        document.getElementById("stGumroad").textContent = integ.gumroad_global_usd || "Configure GUMROAD_ACCESS_TOKEN";
+        document.getElementById("stLemon").textContent = integ.lemonsqueezy_global_usd || "Configure LEMONSQUEEZY_API_KEY";
+        document.getElementById("stKiwify").textContent = integ.kiwify_brasil_brl || "Configure KIWIFY_CLIENT_SECRET";
+
+        const container = document.getElementById("listaProdutos");
+        if (!data.produtos.length) {
+          container.innerHTML = `<div class="col-span-2 p-6 rounded-2xl bg-zinc-900 border border-zinc-800 text-sm text-zinc-400">
+            Nenhum produto gerado ainda. Va na aba <strong>Actions</strong> do GitHub e clique em <strong>Run workflow</strong> para criar os primeiros PDFs em Ingles (USD) e Portugues (BRL).
+          </div>`;
+          return;
+        }
+
+        container.innerHTML = data.produtos.map(p => `
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 space-y-3">
+            <div class="flex justify-between text-[11px] text-zinc-400">
+              <span>${p.id} • ${p.ciclo}</span>
+              <span>${p.criado_em_brt}</span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-zinc-950 border border-emerald-500/30 space-y-1.5">
+              <div class="flex justify-between items-center">
+                <span class="text-[10px] font-bold uppercase text-emerald-400">Exterior (USD - Gumroad / Lemon Squeezy / Etsy)</span>
+                <span class="text-xs font-bold text-white">$${Number(p.preco_usd || 19).toFixed(2)} USD</span>
+              </div>
+              <h2 class="font-bold text-white text-sm">${p.titulo_en}</h2>
+              <p class="text-xs text-zinc-400">${p.subtitulo_en}</p>
+              <p class="text-[11px] text-emerald-300">${p.gumroad_status || ""}</p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="./${p.pdf_en_url}" download class="px-3 py-1.5 rounded-lg bg-emerald-500 text-zinc-950 text-xs font-bold">
+                  Baixar PDF Ingles (USD)
+                </a>
+                <button onclick="navigator.clipboard.writeText(${JSON.stringify(p.copy_en)})" class="px-3 py-1.5 rounded-lg bg-zinc-800 text-xs">
+                  Copiar Copy EN
+                </button>
+                ${p.gumroad_url ? `<a href="${p.gumroad_url}" target="_blank" class="px-3 py-1.5 rounded-lg bg-sky-500 text-zinc-950 text-xs font-bold">Ver no Gumroad</a>` : ""}
+              </div>
+            </div>
+
+            <div class="p-3 rounded-xl bg-zinc-950 border border-zinc-800 space-y-1.5">
+              <div class="flex justify-between items-center">
+                <span class="text-[10px] font-bold uppercase text-amber-400">Brasil (BRL - Kiwify / Hotmart)</span>
+                <span class="text-xs font-bold text-white">R$ ${Number(p.preco_brl || 47.90).toFixed(2)}</span>
+              </div>
+              <h3 class="font-bold text-zinc-200 text-xs">${p.titulo_pt}</h3>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="./${p.pdf_pt_url}" download class="px-3 py-1.5 rounded-lg bg-amber-500 text-zinc-950 text-xs font-bold">
+                  Baixar PDF Portugues (BRL)
+                </a>
+                <button onclick="navigator.clipboard.writeText(${JSON.stringify(p.copy_pt)})" class="px-3 py-1.5 rounded-lg bg-zinc-800 text-xs">
+                  Copiar Copy PT
+                </button>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      } catch (err) {
+        document.getElementById("stGumroad").textContent = "Aguardando primeira execucao do Actions.";
+      }
+    }
+
+    checkAuth();
+  </script>
+</body>
+</html>

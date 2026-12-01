@@ -1,0 +1,18 @@
+COMO CONECTAR AOS MARKETPLACES ESTRANGEIROS (VENDAS EM DOLAR USD / EURO):
+
+1. GUMROAD (Publicacao Automatica Real via API + Saque para o Brasil):
+   - Crie uma conta gratuita em gumroad.com.
+   - Em Settings -> Payouts, cadastre sua conta bancaria brasileira (Gumroad envia o saldo em Dolar direto para sua conta no Brasil via transferencia internacional / Wise / Payoneer).
+   - Em Settings -> Advanced -> Applications, crie um App e gere o "Access Token".
+   - No GitHub (Settings -> Secrets and variables -> Actions), adicione o Secret:
+     Nome: GUMROAD_ACCESS_TOKEN | Valor: seu token do Gumroad.
+   - O motor vai gerar o PDF em ingles e criar/sincronizar o produto no Gumroad automaticamente!
+
+2. LEMON SQUEEZY (Checkout Global Merchant of Record - USD/EUR):
+   - Crie uma conta em lemonsqueezy.com (ele cuida de todos os impostos globais IVA/VAT e repassa para o Brasil via Stripe/Wise/Banco).
+   - Em Settings -> API, gere uma API Key e adicione no GitHub como Secret:
+     Nome: LEMONSQUEEZY_API_KEY | Valor: sua chave.
+
+3. GEMINI API (Obrigatorio para criar os PDFs bilingues):
+   - Gere gratuitamente em aistudio.google.com e adicione como Secret:
+     Nome: GEMINI_API_KEY | Valor: sua chave.

@@ -1,0 +1,11 @@
+{
+  "admin": "adevairn576@gmail.com",
+  "pix_key": "47996447269",
+  "ultima_atualizacao_brt": "Aguardando primeira execucao",
+  "integracoes": {
+    "gumroad_global_usd": "Configure GUMROAD_ACCESS_TOKEN nos Secrets do GitHub",
+    "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets do GitHub",
+    "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets do GitHub"
+  },
+  "produtos": []
+}
