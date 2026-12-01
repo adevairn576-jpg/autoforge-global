@@ -1,0 +1,48 @@
+name: AutoForge AI - Fabrica Global Real (Brasil + Exterior USD)
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+    inputs:
+      quantidade:
+        description: 'Quantidade de produtos globais para gerar agora'
+        required: true
+        default: '3'
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-produtos-globais:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias reais
+        run: |
+          pip install google-genai fpdf2 requests
+
+      - name: Executar Motor Global (Gemini + Gumroad)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GUMROAD_ACCESS_TOKEN: ${{ secrets.GUMROAD_ACCESS_TOKEN }}
+          PIX_KEY: "47996447269"
+          MANUAL_QTY: ${{ github.event.inputs.quantidade }}
+        run: |
+          python motor_autoforge.py
+
+      - name: Salvar PDFs bilingues e atualizar painel no GitHub
+        run: |
+          git config --local user.email "adevairn576@gmail.com"
+          git config --local user.name "AutoForge Global Bot"
+          git add produtos_gerados/ dados_painel.json
+          git commit -m "AutoForge Global: Novos produtos BR + USD gerados e sincronizados" || exit 0
+          git push
