@@ -196,7 +196,8 @@ Retorne APENAS um JSON valido (sem markdown) no formato:
 """
 
 response = client.models.generate_content(
-    model="gemini-3-flash
+    
+model="gemini-3-flash",
     contents=prompt,
 )
 
