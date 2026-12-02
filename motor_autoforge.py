@@ -197,7 +197,7 @@ Retorne APENAS um JSON valido (sem markdown) no formato:
 
 response = client.models.generate_content(
     
-model="gemini-2.0-flash",
+    model="models/gemini-3.8-flash",
     contents=prompt,
 )
 
