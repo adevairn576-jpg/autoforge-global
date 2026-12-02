@@ -1,11 +1,66 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "Aguardando primeira execucao",
+  "ultima_atualizacao_brt": "02/12/2026 14:37:47",
   "integracoes": {
-    "gumroad_global_usd": "Configure GUMROAD_ACCESS_TOKEN nos Secrets do GitHub",
-    "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets do GitHub",
-    "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets do GitHub"
+    "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
+    "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
+    "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
-  "produtos": []
+  "produtos": [
+    {
+      "id": "AF-EE1DE5",
+      "nicho": "AI Prompts for Business",
+      "titulo_pt": "Prompt Engineering B2B: O Arsenal de Inteligência Artificial para Automação Comercial",
+      "subtitulo_pt": "Mais de 300 comandos avançados e testados para prospecção outbound, copywriting persuasivo e suporte automatizado",
+      "preco_brl": 57.0,
+      "copy_pt": "A maioria dos profissionais usa o ChatGPT e o Claude como simples mecanismos de busca e recebe respostas genéricas, robóticas e inúteis. O 'Prompt Engineering B2B' é um sistema estruturado de comandos profundos desenhado especificamente para equipes comerciais, gestores de tráfego, redatores e fundadores de empresas que precisam de resultados mensuráveis. Este guia ensina as técnicas mais avançadas do mercado, como Few-Shot Prompting, Chain-of-Thought e papéis contextuais calibrados com dados de mercado reais. Elimine dezenas de horas de trabalho manual por semana gerando sequências completas de e-mails de vendas, anúncios de alta conversão, análises de concorrência detalhadas e roteiros de negociação que fecham negócios.",
+      "pdf_pt_url": "produtos_gerados/AF-EE1DE5-PT.pdf",
+      "titulo_en": "The B2B Prompt Engineering Playbook: Enterprise AI Frameworks for Rapid Revenue",
+      "subtitulo_en": "300+ tested prompts & system workflows for high-converting sales pipelines, direct-response copy, and executive strategy",
+      "preco_usd": 27.0,
+      "copy_en": "Most businesses utilize ChatGPT and Claude like glorified calculators—and receive generic, uninspired, and frankly unusable outputs in return. The B2B Prompt Engineering Playbook gives you the exact blueprint required to operate LLMs as elite executive operators, data analysts, and top-tier direct-response copywriters. Developed through hundreds of hours of prompt stress-testing across enterprise sales, marketing, and customer success funnels, this toolkit integrates Few-Shot conditioning, Chain-of-Thought architecture, and strict constraint variables. Supercharge your outbound SDR pipelines, create high-converting sales letters, conduct deep competitive audits in minutes, and automate complex knowledge workflows without hiring expensive external agencies.",
+      "pdf_en_url": "produtos_gerados/AF-EE1DE5-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Execucao Manual (14:37 BRT)",
+      "criado_em_brt": "02/12/2026 14:37"
+    },
+    {
+      "id": "AF-1302CD",
+      "nicho": "Micro-SaaS Playbooks",
+      "titulo_pt": "Micro-SaaS com IA: O Guia Prático para Criar e Validar Softwares em 14 Dias",
+      "subtitulo_pt": "Metodologia no-code e low-code para identificar dores de nicho, construir MVPs lucrativos e vender em dólar",
+      "preco_brl": 97.0,
+      "copy_pt": "Você não precisa de milhões de dólares de fundos de venture capital ou de anos de codificação para construir um negócio de software lucrativo. O 'Micro-SaaS com IA' é um manual tático e passo a passo focado no desenvolvimento de ferramentas enxutas, altamente específicas e lucrativas que resolvem problemas críticos de micro-nichos. Utilizando plataformas modernas no-code como Bubble, FlutterFlow, Supabase e APIs abertas (OpenAI, Anthropic e Stripe), você aprenderá como transformar ideias validadas em produtos funcionais em menos de duas semanas. Desenvolva fluxos de receita recorrente previsíveis (MRR), conquiste seus primeiros 100 usuários pagantes sem gastar fortunas com anúncios e construa um ativo digital escalável e pronto para venda internacional.",
+      "pdf_pt_url": "produtos_gerados/AF-1302CD-PT.pdf",
+      "titulo_en": "AI Micro-SaaS Playbook: Build, Launch, and Monetize in 14 Days",
+      "subtitulo_en": "The no-code & low-code roadmap to building lean, profitable B2B SaaS tools powered by AI APIs",
+      "preco_usd": 37.0,
+      "copy_en": "You don't need millions in venture funding or years of full-stack engineering to build a life-changing software business. The AI Micro-SaaS Playbook delivers a battle-tested framework for spotting underserved niche problems, assembling production-ready web apps using modern visual tools, and securing recurring monthly revenue (MRR) fast. Leveraging Bubble, FlutterFlow, Supabase, and cutting-edge LLM APIs, you will learn how to go from raw concept to paying global subscribers in two weeks flat. Discover how to build sustainable software moats, automate customer billing worldwide, and engineer an indie software business engineered for freedom and long-term exit value.",
+      "pdf_en_url": "produtos_gerados/AF-1302CD-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Execucao Manual (14:37 BRT)",
+      "criado_em_brt": "02/12/2026 14:37"
+    },
+    {
+      "id": "AF-EC2E78",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "ClientOS: O Sistema Operacional Definitivo no Notion para Agências e Freelancers",
+      "subtitulo_pt": "Centralize clientes, faturamento, projetos e entregáveis em um painel unificado pronto para escalar",
+      "preco_brl": 67.9,
+      "copy_pt": "Você está perdendo horas toda semana alternando entre Trello, planilhas do Google, Notion desorganizado e mensagens soltas no WhatsApp? O ClientOS foi construído para resolver exatamente esse gargalo operacional. Criado com base nos fluxos de trabalho de agências digitais de alta performance, este template pronto para duplicação transforma o caos administrativo em uma linha de montagem previsível. Você terá acesso a portais exclusivos para clientes com visualização em tempo real, controle financeiro integrado com projeção de receita recorrente (MRR), automação de onboarding de novos projetos e relatórios de progresso em um clique. Deixe para trás a sensação de sobrecarga e transmita autoridade imediata aos seus clientes corporativos desde o primeiro dia.",
+      "pdf_pt_url": "produtos_gerados/AF-EC2E78-PT.pdf",
+      "titulo_en": "ClientOS: The Complete Notion Operating System for Solopreneurs & Boutique Agencies",
+      "subtitulo_en": "Streamline client onboarding, project pipelines, financial tracking, and deliverables in one unified workspace",
+      "preco_usd": 29.0,
+      "copy_en": "Struggling to juggle client communications, scattered Google Sheets, messy Trello boards, and endless email threads? ClientOS is the all-in-one Notion workspace designed to eliminate administrative fatigue and position you as a top-tier operator. Built specifically for high-earning freelancers, consultants, and boutique agencies, ClientOS equips you with white-label client portals, automated onboarding workflows, integrated cash-flow analytics, and frictionless sprint tracking. Stop looking amateur with fragmented tools. Deliver an unforgettable onboarding experience, streamline client approvals, and scale your service business effortlessly from day one.",
+      "pdf_en_url": "produtos_gerados/AF-EC2E78-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Execucao Manual (14:37 BRT)",
+      "criado_em_brt": "02/12/2026 14:37"
+    }
+  ]
 }
