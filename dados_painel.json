@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "04/12/2026 10:08:39",
+  "ultima_atualizacao_brt": "04/12/2026 18:40:54",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-9AF7FC",
+      "nicho": "AI Prompts for Business & Automation",
+      "titulo_pt": "AutoFunnel AI: O Playbook Prático de Funis Autônomos com Make.com e ChatGPT",
+      "subtitulo_pt": "Construa sistemas invisíveis de atração, qualificação de leads e nutrição de vendas 100% no piloto automático sem programar uma única linha de código.",
+      "preco_brl": 87.0,
+      "copy_pt": "Vender na internet todos os dias não precisa significar passar 12 horas colado no WhatsApp respondendo 'quanto custa' ou contratando equipes caras de SDR antes da hora. Com os avanços recentes das APIs de inteligência artificial e plataformas no-code, qualquer criador, consultor ou prestador de serviços pode operar um funil de vendas inteligente que atrai, qualifica, quebra objeções e entrega propostas comerciais 24 horas por dia, 7 dias por semana. O AutoFunnel AI é o playbook técnico e estratégico que entrega a receita exata para integrar o Make.com aos modelos GPT-4o, transformando conversas frias em transações financeiras. Você terá acesso aos prompts de engenharia reversa para qualificação B2B e B2C, arquiteturas completas de webhooks para captura instantânea de leads vindos de formulários ou redes sociais, e modelos de roteirização preditiva que adaptam a mensagem de vendas ao perfil psicológico de cada cliente. Pare de perder vendas enquanto dorme e automatize o fechamento do seu negócio com inteligência artificial hoje mesmo.",
+      "pdf_pt_url": "produtos_gerados/AF-9AF7FC-PT.pdf",
+      "titulo_en": "AutoFunnel AI: The No-Code Autonomous Sales Funnel Blueprint with Make & ChatGPT",
+      "subtitulo_en": "Build self-operating lead capture, qualification, and hyper-personalized nurturing engines without writing a single line of code.",
+      "preco_usd": 37.0,
+      "copy_en": "Generating high-value sales online should never require you to live inside client DMs, answer repetitive inquiries, or burn thousands of dollars hiring junior SDRs prematurely. With modern API automations and large language models, solo founders, agencies, and consultants can deploy intelligent conversion engines that operate flawlessly around the clock. AutoFunnel AI is an end-to-end implementation playbook that bridges the power of Make.com and ChatGPT (GPT-4o) into a cohesive revenue generation machine. Inside, you get turnkey webhook blueprints, custom JSON data schemas, battle-tested system prompts for precise lead scoring, and automated follow-up cadences that tailor sales copy to the exact psychological archetype of your buyer. Transform incoming cold traffic into pre-sold, qualified pipeline opportunities while you focus on core product delivery. Unlock the ultimate unfair advantage of hands-off B2B and B2C sales automation today.",
+      "pdf_en_url": "produtos_gerados/AF-9AF7FC-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "04/12/2026 18:40"
+    },
+    {
+      "id": "AF-7969CD",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "LifeOS Elite: O Sistema Definitivo de Segunda Mente e Gestão Executiva no Notion",
+      "subtitulo_pt": "Transforme o caos mental em execução implacável com uma arquitetura digital completa baseada no método P.A.R.A. e produtividade de alto impacto.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você já sentiu que trabalha o dia inteiro, consome dezenas de conteúdos úteis, mas quando chega a noite tem a sensação de que não construiu nada tangível? A sobrecarga de informação drena a clareza dos profissionais modernos. O LifeOS Elite não é apenas mais um template bonitinho de Notion; é uma infraestrutura de pensamento e execução inspirada nos métodos de Tiago Forte e Ray Dalio. Com este sistema, você centraliza projetos em andamento, áreas de responsabilidade, recursos reutilizáveis e arquivos mortos em um fluxo de dados interconectado. Elimine de vez as anotações espalhadas pelo WhatsApp, Google Keep e blocos de notas. Assuma o controle da sua rotina diária com painéis customizados para metas trimestrais, rastreamento de hábitos com métricas visuais e rituais de reflexão que blindam seu foco. Se você busca parar de apagar incêndios e começar a orquestrar seus negócios e vida pessoal como um executivo de alto rendimento, o LifeOS Elite é o seu divisor de águas.",
+      "pdf_pt_url": "produtos_gerados/AF-7969CD-PT.pdf",
+      "titulo_en": "LifeOS Elite: The Ultimate Notion Second Brain & Executive Life Operating System",
+      "subtitulo_en": "Turn mental clutter into high-leverage execution with an all-in-one Notion workspace powered by the P.A.R.A. framework and executive review cadences.",
+      "preco_usd": 29.0,
+      "copy_en": "Are you exhausted from juggling multiple apps, losing golden ideas in messy notes, and finishing your workdays with the nagging feeling that you accomplished very little? High performers do not rely on raw willpower; they rely on bulletproof systems. LifeOS Elite is an interconnected Notion workspace engineered for entrepreneurs, knowledge workers, and creators who demand absolute operational clarity. Built upon the battle-tested P.A.R.A. methodology and Ray Dalio-inspired decision loops, this operating system organizes your projects, active areas, knowledge vaults, and habits into a unified single source of truth. Say goodbye to scattered bookmarks, forgotten reading notes, and chaotic to-do lists. LifeOS Elite automates your weekly planning cadences, tracks key health and work habits with sleek visual metrics, and ensures that every daily action moves the needle toward your quarterly revenue and lifestyle targets. Stop reacting to external noise and step into the pilot seat of your life with executive-grade digital precision.",
+      "pdf_en_url": "produtos_gerados/AF-7969CD-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "04/12/2026 18:40"
+    },
     {
       "id": "AF-DB6E3B",
       "nicho": "AI Content & Solopreneur Workflows",
