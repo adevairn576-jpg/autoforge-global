@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "05/12/2026 09:50:54",
+  "ultima_atualizacao_brt": "05/12/2026 18:35:20",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-B3A36F",
+      "nicho": "Notion Productivity Systems & Personal Finance",
+      "titulo_pt": "CashFlow Architecture: O Sistema de Orçamento Base Zero e Runway Financeiro no Notion",
+      "subtitulo_pt": "O painel definitivo de engenharia financeira pessoal para gerenciar fluxo de caixa multi-moeda, envelopes digitais e autonomia patrimonial.",
+      "preco_brl": 67.0,
+      "copy_pt": "Pare de gerenciar seu patrimônio com planilhas amadoras que quebram a cada fórmula complexa. O CashFlow Architecture é um sistema operacional completo construído no Notion para profissionais digitais, freelancers e empreendedores que recebem em múltiplas moedas e precisam de clareza cirúrgica sobre seus números. Baseado nos princípios do Orçamento Base Zero (Zero-Based Budgeting) e nas metodologias de tesouraria de startups, este sistema conecta suas contas bancárias, investimentos, cartões de crédito e despesas recorrentes em um único painel executivo. Saiba exatamente qual é o seu 'runway' (meses de sobrevivência sem receitas), quanto você pode alocar para aportes estratégicos todo mês e elimine para sempre o estresse financeiro através da automação lógica do Notion.",
+      "pdf_pt_url": "produtos_gerados/AF-B3A36F-PT.pdf",
+      "titulo_en": "CashFlow Architecture: The Notion Zero-Based Budgeting & Runway Engine",
+      "subtitulo_en": "An executive-grade personal cash flow management dashboard designed for digital founders, freelancers, and multi-currency operators.",
+      "preco_usd": 29.0,
+      "copy_en": "Ditch clunky spreadsheets and take complete control over your personal cash flow with a battle-tested Notion operating system. CashFlow Architecture merges the rigor of Zero-Based Budgeting with startup treasury management principles to give you an infallible view of your net liquid wealth. Designed for global freelancers, digital creators, and remote professionals earning in multiple currencies, this system centralizes income streams, runway calculations, sinking funds, and recurring burn rates into one streamlined command center. Stop guessing your safe-to-spend limits and start optimizing your capital allocation with military precision.",
+      "pdf_en_url": "produtos_gerados/AF-B3A36F-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "05/12/2026 18:35"
+    },
+    {
+      "id": "AF-737C77",
+      "nicho": "Print-on-Demand & Digital Assets",
+      "titulo_pt": "VectorCraft AI: O Sistema de Criação de SVGs e Clipart com Midjourney para Etsy",
+      "subtitulo_pt": "O método prático para transformar prompts calibrados em pacotes de arquivos vetoriais lucrativos, stickers e estampas vendáveis em escala global.",
+      "preco_brl": 47.9,
+      "copy_pt": "Descubra como monetizar o mercado global de produtos digitais no Etsy, Creative Fabrica e Shopify sem precisar ser um ilustrador profissional. O VectorCraft AI entrega a fórmula exata de parâmetros para o Midjourney v6 focada em produzir ilustrações planas, isolamento perfeito em fundo branco, traços limpos e estética comercialmente validada. Você receberá o fluxo de trabalho completo de pós-processamento: conversão automatizada em SVG via ferramentas gratuitas e por lote, organização de metadados, tags de alta conversão para o algoritmo do Etsy e estratégias de empacotamento em bundles que elevam o ticket médio. Comece a criar ativos digitais passivos que vendem 24 horas por dia em dólares para clientes de todo o mundo.",
+      "pdf_pt_url": "produtos_gerados/AF-737C77-PT.pdf",
+      "titulo_en": "VectorCraft AI: The Midjourney Vector & Clipart Production Blueprint for Etsy",
+      "subtitulo_en": "The repeatable framework to generate commercial-grade SVG bundles, clipart, and digital assets using precision AI prompts for global marketplaces.",
+      "preco_usd": 19.0,
+      "copy_en": "Unlock high-margin digital product sales on Etsy, Creative Fabrica, and Gumroad without manual drawing skills. VectorCraft AI delivers the exact prompt mechanics and technical parameters required to produce clean, cut-ready vector artwork inside Midjourney v6. Master the art of flat illustrations, zero-gradient color blocking, and automatic background separation. You will also get the step-by-step vectorization pipeline to turn AI outputs into layered SVGs, transparent PNGs, and DXF cut files ready for crafters and commercial print shops. Build an automated digital inventory that compounds in sales value and earns passive revenue worldwide.",
+      "pdf_en_url": "produtos_gerados/AF-737C77-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "05/12/2026 18:35"
+    },
     {
       "id": "AF-2BA273",
       "nicho": "Micro-SaaS & No-Code Playbooks",
