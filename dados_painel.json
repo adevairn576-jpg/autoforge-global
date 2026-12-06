@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "06/12/2026 09:49:56",
+  "ultima_atualizacao_brt": "06/12/2026 18:35:16",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-722A2F",
+      "nicho": "AI Prompts for Business & Strategy",
+      "titulo_pt": "PromptStack Executive: O Motor de Inteligência Artificial para Validação de Mercado, Estratégia e M&A",
+      "subtitulo_pt": "Transforme LLMs em uma equipe sênior de consultoria estratégica para modelagem de negócios, benchmarking competitivo e tomada de decisão de alto impacto.",
+      "preco_brl": 87.0,
+      "copy_pt": "A maioria dos profissionais e líderes de negócios utiliza inteligência artificial apenas para gerar textos genéricos e e-mails básicos, desperdiçando mais de 90% do potencial analítico dos modelos de fronteira como Claude 3.5 Sonnet, GPT-4o e DeepSeek. O PromptStack Executive é uma biblioteca técnica avançada com mais de 120 frameworks proprietários estruturados para atuar como diretores virtuais de estratégia, analistas financeiros seniores e especialistas em expansão de mercado. Desenvolvido para fundadores, consultores de gestão e investidores, este sistema elimina alucinações e respostas superficiais por meio de técnicas de Few-Shot Prompting, Cadeia de Pensamento (Chain-of-Thought) e Context Injection. Descubra como desmontar a tese de produtos concorrentes, auditar Unit Economics (LTV, CAC, Payback), estruturar apresentações executivas para captação de investimento e mapear lacunas não exploradas em nichos saturados em questão de minutos.",
+      "pdf_pt_url": "produtos_gerados/AF-722A2F-PT.pdf",
+      "titulo_en": "PromptStack Executive: The Enterprise AI Framework for Market Intelligence & Strategic Growth",
+      "subtitulo_en": "Deploy custom Chain-of-Thought AI frameworks to audit unit economics, out-position competitors, and accelerate executive decision-making.",
+      "preco_usd": 37.0,
+      "copy_en": "Most founders, corporate operators, and agency leaders use generative AI like an expensive intern: writing generic social posts and summarizing emails. Meanwhile, top-tier consultants and venture studios are using structured system prompts to stress-test business models, forecast financial unit economics, and dismantle competitor moats. PromptStack Executive is a high-caliber prompt engineering operating system engineered specifically for Claude 3.5 Sonnet, GPT-4o, and enterprise reasoning models. Packed with 120+ battle-tested prompts built with precise role-framing, Few-Shot constraints, and recursive feedback loops, this toolkit equips you with an on-demand strategy boardroom. Conduct rigorous market intelligence, stress-test your LTV/CAC ratios, discover unsaturated customer segments, and draft investor-grade business models in minutes instead of weeks.",
+      "pdf_en_url": "produtos_gerados/AF-722A2F-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "06/12/2026 18:35"
+    },
+    {
+      "id": "AF-CDEEF7",
+      "nicho": "Personal Finance Trackers & Notion Systems",
+      "titulo_pt": "CashFlow Studio: O Sistema Operacional de Fluxo de Caixa e Planejamento de Riqueza no Notion",
+      "subtitulo_pt": "Mapeie cada centavo, elimine gargalos operacionais e acelere sua taxa de poupança com um painel financeiro multi-contas automatizado.",
+      "preco_brl": 67.9,
+      "copy_pt": "Você realmente sabe para onde vai cada real do seu faturamento ou salário no final do mês? A maioria das pessoas perde até 28% do seu patrimônio anual por falta de visibilidade granular sobre fluxo de caixa, despesas invisíveis e ausência de projeções de curto e longo prazo. O CashFlow Studio transforma o Notion em um verdadeiro centro de comando financeiro de padrão corporativo, adaptado tanto para finanças pessoais de alta renda quanto para prestadores de serviços, freelancers e pequenos negócios digitais. Esqueça planilhas confusas com macros corrompidas e fórmulas quebradas. Com nosso sistema relacional integrado, você registra entradas, saídas, parcelamentos futuros, reservas de emergência e aportes em menos de 60 segundos por dia. Tenha visão em tempo real da sua taxa de sobrevivência financeira (runway), controle de impostos provisionados e distribuição inteligente de dividendos pessoais através do método de envelopes dinâmicos.",
+      "pdf_pt_url": "produtos_gerados/AF-CDEEF7-PT.pdf",
+      "titulo_en": "CashFlow Studio: The Executive Notion Cash Flow & Net Worth Command Center",
+      "subtitulo_en": "Take absolute control of your multi-account cash runway, eliminate hidden expenses, and scale net worth tracking with an automated zero-base framework.",
+      "preco_usd": 27.0,
+      "copy_en": "Are you losing track of your real liquidity across decentralized accounts, multiple payment processors, and recurring subscriptions? Most founders, remote consultants, and high-income earners leak between 15% to 30% of their operational margins simply due to blind spots in multi-currency cash flow tracking. CashFlow Studio is an enterprise-grade Notion architecture engineered to replace bloated accounting software and broken Excel spreadsheets with an intuitive, unified operating system. Effortlessly manage personal net worth and solopreneur cash flow within a single synchronized dashboard. Track your exact financial runway in days, model automated tax reserves, capture variable costs with sub-second mobile inputs, and visualize your real balance sheet in real time. Perfect for Gumroad creators, digital agency owners, and professionals who demand institutional clarity over their financial trajectory.",
+      "pdf_en_url": "produtos_gerados/AF-CDEEF7-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "06/12/2026 18:35"
+    },
     {
       "id": "AF-3AB336",
       "nicho": "Micro-SaaS & No-Code Business",
