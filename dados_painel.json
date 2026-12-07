@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "06/12/2026 18:35:16",
+  "ultima_atualizacao_brt": "07/12/2026 18:46:19",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-8B3504",
+      "nicho": "AI Prompts for Business",
+      "titulo_pt": "AIAgency Blueprint: O Framework Definitivo para Criar e Vender Automações com IA",
+      "subtitulo_pt": "Engenharia reversa completa para empacotar, precificar e entregar fluxos autônomos com Make, n8n e LLMs para empresas B2B.",
+      "preco_brl": 67.9,
+      "copy_pt": "Empresas tradicionais estão desesperadas para cortar custos e adotar inteligência artificial, mas não sabem por onde começar. O AIAgency Blueprint é o guia definitivo para você se posicionar como um Consultor de Automação de IA de alto valor, sem precisar escrever uma única linha de código tradicional. Você terá acesso aos exatos scripts de vendas consultivas, contratos blindados, matrizes de cálculo de precificação baseadas em ROI e blueprints operacionais prontos de fluxos no Make e n8n integrados à API da OpenAI e Claude. Aprenda a estruturar ofertas irresistíveis como atendimento autônomo multicanal, triagem inteligente de leads com enriquecimento de dados e pipelines automatizados de relatórios corporativos. Este material elimina anos de tentativa e erro, entregando o caminho exato para fechar contratos recorrentes (retainers) de R$ 3.000 a R$ 10.000 por cliente, capitalizando na maior transformação econômica da década.",
+      "pdf_pt_url": "produtos_gerados/AF-8B3504-PT.pdf",
+      "titulo_en": "AI Agency Blueprint: The High-Ticket Automation & Enterprise Prompt Framework",
+      "subtitulo_en": "Package, price, and deploy autonomous LLM workflows, CRM data pipelines, and intelligent agents for B2B clients worldwide.",
+      "preco_usd": 39.0,
+      "copy_en": "Businesses across every industry are rushing to adopt artificial intelligence, yet 95% lack the internal engineering expertise to build real systems. The AI Agency Blueprint gives you the end-to-end operational playbook to launch a profitable AI Automation Agency (AAA) from scratch without coding background. Inside, you discover battle-tested client acquisition funnels, outbound cold outreach scripts with proven 30%+ response rates, client audit frameworks, and production-ready workflow schematics using Make, n8n, and custom LLM API architectures. Stop selling low-margin freelance hours and start packaging scalable AI systems such as automated customer triage, dynamic lead enrichment pipelines, and internal company knowledge bases. Master the science of closing $2,500 to $7,500 monthly retainers by delivering measurable operational savings. This is your definitive tactical blueprint to dominating the global business automation marketplace.",
+      "pdf_en_url": "produtos_gerados/AF-8B3504-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "07/12/2026 18:46"
+    },
+    {
+      "id": "AF-6A9420",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "SprintOS: O Framework Ágil e Sistema de Execução Implacável no Notion",
+      "subtitulo_pt": "Transforme metas ambiciosas em ciclos de sprints de 14 dias com rastreamento de foco profundo, velocity score e gestão de energia.",
+      "preco_brl": 57.0,
+      "copy_pt": "A maioria dos profissionais falha em cumprir metas anuais porque planeja em horizontes distantes e perde a tração diária. O SprintOS elimina a procrastinação sistêmica ao importar as metodologias ágeis mais avançadas das maiores startups do Vale do Silício diretamente para o Notion. Em vez de to-do lists infinitas que apenas geram ansiedade, o SprintOS estrutura sua rotina em ciclos ultra focados de duas semanas com metas binárias, métricas de velocidade e alocação calculada de blocos de deep work. Projetado para solopreneurs, executivos, desenvolvedores e criadores que precisam entregar projetos complexos sem esgotamento mental, este sistema integra painéis interligados de projetos, backlog categorizado por esforço vs. impacto (Matriz ICE), registros matinais de clareza cognitiva e retrospectivas automatizadas. Pare de colecionar tarefas esquecidas: implemente agora uma máquina de execução implacável que converte foco em faturamento real e entregas tangíveis.",
+      "pdf_pt_url": "produtos_gerados/AF-6A9420-PT.pdf",
+      "titulo_en": "SprintOS: The Agile Execution & Deep Work Operating System for Notion",
+      "subtitulo_en": "Turn ambitious annual goals into high-velocity 14-day sprints with focus tracking, ICE prioritization, and energy architecture.",
+      "preco_usd": 27.0,
+      "copy_en": "Most high-performers, builders, and solo operators fail to hit their annual milestones because traditional task managers only manage chaos instead of driving real momentum. SprintOS bridges the gap between Silicon Valley agile development methodologies and personal productivity inside a modular, high-performance Notion ecosystem. By breaking your year into bi-weekly focused sprints, SprintOS eliminates cognitive overload and procrastination. The framework provides structured ICE prioritization models, dynamic time-blocked focus dashboards, automated sprint retrospectives, and an integrated energy management protocol. Whether you are scaling a digital agency, launching digital products, or writing technical research, SprintOS transforms scattered daily efforts into measurable, high-velocity output. Stop maintaining passive to-do lists and deploy a battle-tested execution operating system that guarantees compound progress every single day.",
+      "pdf_en_url": "produtos_gerados/AF-6A9420-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "07/12/2026 18:46"
+    },
     {
       "id": "AF-722A2F",
       "nicho": "AI Prompts for Business & Strategy",
