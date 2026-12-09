@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "07/12/2026 18:46:19",
+  "ultima_atualizacao_brt": "09/12/2026 18:54:25",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-FAB2BA",
+      "nicho": "Print-on-Demand & Digital Assets",
+      "titulo_pt": "VectorCraft AI: A Fábrica de Clipart, SVGs e Estampas Lucrativas com Midjourney v6",
+      "subtitulo_pt": "Fórmulas exatas de prompts paramétricos, vetorização limpa e esteira de publicação para Etsy e Creative Market.",
+      "preco_brl": 47.0,
+      "copy_pt": "O mercado de produtos digitais no Etsy, Creative Market e plataformas de Print-on-Demand movimenta bilhões de dólares todos os anos, e a demanda por pacotes de clipart de alta qualidade, ilustrações vetoriais e adesivos nunca foi tão alta. O VectorCraft AI entrega o método passo a passo para criar coleções visuais deslumbrantes e comercialmente lucrativas utilizando o Midjourney v6 e ferramentas gratuitas de vetorização. Esqueça os resultados amadores, fundos poluídos e traços borrados que a maioria dos criadores obtém. Com este playbook prático, você terá em mãos a biblioteca definitiva de parâmetros de iluminação, paletas de cores comerciais e fórmulas de prompt isolado em fundo branco. Aprenda a montar pacotes temáticos profissionais, converter bitmaps em vetores SVG infinitamente escaláveis e automatizar suas listagens para construir uma renda passiva sólida em moeda forte.",
+      "pdf_pt_url": "produtos_gerados/AF-FAB2BA-PT.pdf",
+      "titulo_en": "VectorCraft AI: The Midjourney v6 Clipart & SVG Master Prompt Playbook",
+      "subtitulo_en": "Precision prompt engineering, automated vectorization workflows, and Etsy bundle scaling for passive income.",
+      "preco_usd": 19.0,
+      "copy_en": "The global demand for digital downloads, scalable graphics, and print-on-demand assets on platforms like Etsy, Shopify, and Creative Market is at an all-time high. However, amateur AI generations with messy backgrounds and pixelated edges simply do not sell. VectorCraft AI gives you the battle-tested blueprint to generate immaculate, high-converting clipart collections, sticker packs, and scalable vector graphics using Midjourney v6. Inside this comprehensive manual, you will unlock exact keyword configurations, aspect-ratio formulas, background isolation tricks, and batch vectorization workflows that produce clean SVGs compatible with Cricut and commercial printing software. Stop guessing prompt combinations and start building an automated digital asset store that generates passive income around the clock. Download the playbook and launch your commercial design vault today.",
+      "pdf_en_url": "produtos_gerados/AF-FAB2BA-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "09/12/2026 18:54"
+    },
+    {
+      "id": "AF-D86EF7",
+      "nicho": "Micro-SaaS & AI Development",
+      "titulo_pt": "FullStack AI: O Playbook de Desenvolvimento e Lançamento Rápido com Cursor, v0 e Claude",
+      "subtitulo_pt": "Do zero ao deploy de web apps funcionais e escaláveis em dias, sem depender de equipes de engenharia caras.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você já teve uma ideia brilhante de produto digital ou ferramenta SaaS, mas travou na barreira técnica de programação ou no custo astronômico de contratar desenvolvedores? O FullStack AI é o manual definitivo que nivelou o jogo. Projetado para solopreneurs, designers e profissionais que desejam construir aplicações reais na velocidade do pensamento, este guia prático revela como orquestrar Cursor AI, Claude 3.5 Sonnet, v0.dev e Supabase para transformar especificações em texto em código limpo, modular e pronto para produção. Pare de gastar meses em tutoriais genéricos e aprenda a arquitetar bancos de dados, desenhar interfaces modernas e publicar ferramentas com autenticação e pagamentos em questão de dias. Adquira acesso imediato ao framework de desenvolvimento mais rápido do mercado e lance seu próximo software ainda esta semana.",
+      "pdf_pt_url": "produtos_gerados/AF-D86EF7-PT.pdf",
+      "titulo_en": "FullStack AI: The Rapid Prototyping & Micro-SaaS Shipping Playbook",
+      "subtitulo_en": "Architect, build, and deploy production-ready web applications in days using Cursor, v0, and Claude.",
+      "preco_usd": 29.0,
+      "copy_en": "Stop letting technical complexity kill your software ideas. The modern solo founder stack has completely changed, allowing non-technical creators and experienced builders alike to ship full-stack web applications at unprecedented speeds. FullStack AI is the definitive, no-fluff guide designed for ambitious creators who want to leverage Cursor AI, Claude 3.5 Sonnet, v0.dev, and Supabase to ship commercial Micro-SaaS products. You will learn the exact prompt architectures, codebase rule configurations, and database orchestration workflows required to build production-grade software without getting lost in debugging nightmares. Whether you want to launch niche utilities, client portals, or subscription SaaS tools, this playbook hands you the battle-tested engineering blueprint to turn prompts into profitable software. Get instant access and ship your first software project this weekend.",
+      "pdf_en_url": "produtos_gerados/AF-D86EF7-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "09/12/2026 18:54"
+    },
     {
       "id": "AF-8B3504",
       "nicho": "AI Prompts for Business",
