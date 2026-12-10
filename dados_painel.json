@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "09/12/2026 18:54:25",
+  "ultima_atualizacao_brt": "10/12/2026 19:04:44",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-307F22",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "ConsultantOS: O Ecossistema Notion para Gestão de Consultorias e Serviços High-Ticket",
+      "subtitulo_pt": "O sistema operacional integrado para centralizar onboarding de clientes, portais colaborativos, sprints de entrega e faturamento recorrente sem ferramentas dispersas.",
+      "preco_brl": 89.0,
+      "copy_pt": "Chega de gerenciar clientes premium utilizando planilhas desconexas, pastas confusas no Google Drive e conversas caóticas no WhatsApp. O ConsultantOS é a solução de ponta a ponta desenvolvida no Notion para consultores, estrategistas e pequenas bancas de serviços especializados que cobram honorários elevados e precisam entregar uma experiência de cliente impecável. Este template avançado une em um único banco de dados relacional: pipeline de vendas consultivas, portais compartilháveis com controle de acesso para clientes, cronogramas de entrega baseados em marcos (milestones) e relatórios executivos automatizados. Impressione seus clientes desde o primeiro minuto de onboarding, elimine o retrabalho operacional e posicione sua marca em um patamar de profissionalismo que justifica tickets de múltiplos quatro a cinco dígitos.",
+      "pdf_pt_url": "produtos_gerados/AF-307F22-PT.pdf",
+      "titulo_en": "ConsultantOS: The Notion Operating System for High-Ticket Advisors & Boutique Firms",
+      "subtitulo_en": "An end-to-end relational workspace to streamline client onboarding, shared deliverable hubs, milestone tracking, and consulting profitability.",
+      "preco_usd": 39.0,
+      "copy_en": "High-fee clients demand a premier digital experience from contract signature to final deliverable. If your consulting operation is held together by messy email threads, scattered Google Docs, and forgotten Slack channels, you are actively eroding trust and capping your pricing power. ConsultantOS is a comprehensive Notion workspace engineered specifically for solo consultants, executive advisors, and boutique agencies selling high-ticket retainers. Manage prospective deal flow, instantiate dedicated white-label client portals, monitor project profitability, and orchestrate sprint milestones within an interconnected relational database architecture. Deliver institutional-level executive clarity that justifies $5k-$20k retainers and secures effortless client renewals.",
+      "pdf_en_url": "produtos_gerados/AF-307F22-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "10/12/2026 19:04"
+    },
+    {
+      "id": "AF-43F504",
+      "nicho": "AI Prompts for Business",
+      "titulo_pt": "PromptOps B2B: O Framework de IA para Prospecção Fria e Fechamento de Vendas",
+      "subtitulo_pt": "O sistema definitivo de prompts parametrizados para qualificação, personalização outbound e automação de follow-ups que triplicam reuniões agendadas.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você ainda perde mais de duas horas por dia vasculhando perfis no LinkedIn e escrevendo e-mails frios que são ignorados? O PromptOps B2B é a virada de chave para SDRs, consultores e agências que precisam de pipeline previsível. Não entregamos listas genéricas de comandos; entregamos uma infraestrutura corporativa de prompts encadeados com variáveis de contexto, gatilhos de dor setorial e frameworks de persuasão neurocognitiva. Automatize o enriquecimento de leads, construa sequências hiperpersonalizadas de cold mail em escala de 1-para-muitos e quebre objeções de preço antes mesmo da proposta comercial. Instale este protocolo na sua rotina e transforme o ChatGPT e o Claude nos seus assistentes comerciais sêniores que trabalham 24/7 sem salário fixo.",
+      "pdf_pt_url": "produtos_gerados/AF-43F504-PT.pdf",
+      "titulo_en": "PromptOps B2B: The AI Outbound Prospecting & Deal Closing Engine",
+      "subtitulo_en": "Battle-tested prompt chains and contextual frameworks to automate lead qualification, hyper-personalized cold outreach, and rapid pipeline generation.",
+      "preco_usd": 27.0,
+      "copy_en": "Stop wasting 15+ hours every week crafting generic cold emails that land directly in the spam folder or get immediately archived. PromptOps B2B is an enterprise-grade prompt framework designed for founders, B2B agencies, and SDRs who demand qualified pipeline without inflating headcount. This is not a fluffy PDF of random chat starters; it is a full operational stack of parameterized prompts built on proven cognitive sales psychology. Inject raw company data into Claude or ChatGPT and extract hyper-tailored value propositions, pain-point analyses, and 4-step multi-channel cold sequences within seconds. Turn generative AI into your top-performing sales development rep today.",
+      "pdf_en_url": "produtos_gerados/AF-43F504-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "10/12/2026 19:04"
+    },
     {
       "id": "AF-FAB2BA",
       "nicho": "Print-on-Demand & Digital Assets",
