@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "11/12/2026 10:20:04",
+  "ultima_atualizacao_brt": "11/12/2026 18:53:07",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-73DC55",
+      "nicho": "AI Prompts & Print-on-Demand",
+      "titulo_pt": "VectorCraft AI: O Guia Definitivo de Prompts Midjourney para Vetores, Stickers e Estampas Comerciais",
+      "subtitulo_pt": "Domine a geração de cliparts isolados, padrões seamless e designs vetoriais prontos para venda no Etsy, Redbubble e Amazon Merch.",
+      "preco_brl": 47.0,
+      "copy_pt": "O mercado global de produtos digitais no Etsy e lojas de Print-on-Demand movimenta bilhões de dólares todos os anos, mas 90% dos criadores falham ao usar inteligência artificial porque geram imagens cheias de artefatos, fundos poluídos e baixa resolução que não servem para impressão. O VectorCraft AI entrega o blueprint exato para você produzir artes limpas no Midjourney prontas para vetorização comercial instantânea. Tenha acesso a fórmulas testadas de engenharia de prompts para criar stickers die-cut, cliparts em estilo aquarela e cartoon sobre fundo branco puro, padrões repetíveis (seamless patterns) para papéis digitais e estampas tipográficas para camisetas. Além da biblioteca completa de prompts modulares, você receberá o passo a passo para vetorizar e fazer upscale para 300 DPI sem perder nitidez, permitindo empacotar coleções digitais e começar a faturar em dólar e euro em questão de dias.",
+      "pdf_pt_url": "produtos_gerados/AF-73DC55-PT.pdf",
+      "titulo_en": "VectorCraft AI: The Midjourney Prompt Engine for Commercial Clipart, Stickers & Merch",
+      "subtitulo_en": "Generate ultra-clean vector graphics, seamless patterns, and high-converting POD designs ready for Etsy, Redbubble, and KDP.",
+      "preco_usd": 21.0,
+      "copy_en": "The global digital download and print-on-demand market on Etsy, Redbubble, and Amazon Merch is booming, but amateur AI creators are failing because they upload messy, low-res images with cluttered backgrounds that look terrible on physical products. VectorCraft AI is the definitive prompt engineering system built to generate crisp, production-ready vector assets directly out of Midjourney. Inside, you get battle-tested modular prompts for die-cut stickers, clean watercolor cliparts, isolated flat vector icons, seamless pattern tiles, and high-impact t-shirt graphics. More than just prompt formulas, this playbook walks you through professional post-processing pipelines: instant background isolation, AI-powered lossless 300 DPI upscaling, and single-click SVG vectorization. Stop wasting hours guessing prompt keywords—build cohesive commercial design bundles that sell on autopilot to buyers worldwide.",
+      "pdf_en_url": "produtos_gerados/AF-73DC55-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "11/12/2026 18:53"
+    },
+    {
+      "id": "AF-B6E995",
+      "nicho": "Notion Productivity & Personal Finance",
+      "titulo_pt": "BudgetFlow Pro: O Rastreador Financeiro Inteligente de Fluxo de Caixa Pessoal e Patrimônio no Notion",
+      "subtitulo_pt": "O dashboard automatizado no Notion para rastrear receitas, despesas multi-moeda, metas de aporte e evolução patrimonial sem planilhas complexas.",
+      "preco_brl": 57.0,
+      "copy_pt": "Você já começou dezenas de planilhas financeiras que abandonou em duas semanas porque eram feias, complexas e lentas de atualizar? O BudgetFlow Pro foi desenhado para resolver definitivamente esse atrito. Desenvolvido para freelancers, criadores de conteúdo e profissionais liberais que lidam com entradas variáveis e múltiplas moedas, este sistema no Notion unifica tudo em um painel minimalista e 100% intuitivo. Visualize seu fluxo de caixa mensal, controle despesas fixas e variáveis por categoria com barras de progresso dinâmicas, monitore fundos de emergência e calcule sua taxa de poupança em tempo real. Compatível com dispositivos móveis para que você registre transações em menos de cinco segundos direto do smartphone. Pare de perder o controle do seu dinheiro e construa uma visão executiva do seu patrimônio com a estética e o poder do Notion.",
+      "pdf_pt_url": "produtos_gerados/AF-B6E995-PT.pdf",
+      "titulo_en": "BudgetFlow Pro: The Ultimate Notion Personal Finance & Net Worth Tracker",
+      "subtitulo_en": "An automated Notion finance dashboard to master multi-currency cash flow, track net worth, and eliminate budgeting friction.",
+      "preco_usd": 24.0,
+      "copy_en": "Are you tired of starting complex spreadsheets every January only to abandon them three weeks later because logging expenses feels like doing unpaid administrative chores? BudgetFlow Pro is an elegant, frictionless Notion operating system engineered specifically for digital nomads, freelancers, and remote professionals who want crystal-clear financial control without the overwhelm. Designed with seamless mobile-quick-entry toggles, you can log expenses in under five seconds on the go. Automatically aggregate recurring subscriptions, allocate discretionary spending limits with visual progress bars, manage multi-currency accounts, and monitor your total net worth trajectory across bank accounts, crypto wallets, and brokerage portfolios. Turn chaotic finances into a sleek executive dashboard that keeps you disciplined, accountable, and focused on compounding your wealth every single month.",
+      "pdf_en_url": "produtos_gerados/AF-B6E995-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "11/12/2026 18:53"
+    },
     {
       "id": "AF-1A7910",
       "nicho": "Print-on-Demand Design Guides",
