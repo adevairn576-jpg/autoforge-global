@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "12/12/2026 10:00:02",
+  "ultima_atualizacao_brt": "12/12/2026 18:55:40",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-EDB46F",
+      "nicho": "AI Prompts for Business & Executive Operations",
+      "titulo_pt": "OpsPrompt AI: O Sistema Operacional de Prompts para Automação de Processos, Tomada de Decisão e Gestão Ágil",
+      "subtitulo_pt": "Mais de 180 prompts estruturados com metodologia Few-Shot e Chain-of-Thought para founders, COOs e gestores escalarem operações sem inflar o headcount.",
+      "preco_brl": 87.0,
+      "copy_pt": "Empresas não quebram por falta de produto; quebram por ineficiência operacional, gargalos na tomada de decisão e equipes sobrecarregadas com trabalho burocrático e repetitivo. O OpsPrompt AI é um sistema avançado de inteligência artificial desenhado especificamente para líderes de operações, fundadores de startups e gerentes que precisam multiplicar a capacidade produtiva da sua empresa sem contratar dezenas de novos funcionários. Esqueça prompts genéricos de internet que geram respostas superficiais. Este arsenal foi desenvolvido utilizando técnicas de Few-Shot Prompting, Chain-of-Thought (Cadeia de Pensamento) e System Roles projetados para auditar processos internos, criar Procedimentos Operacionais Padrão (SOPs) à prova de erros, redigir análises de risco financeiro, otimizar rotinas de fornecedores e mediar conflitos de equipe. Com o OpsPrompt AI, você transforma o ChatGPT ou Claude em um consultor de operações sênior da McKinsey disponível 24 horas por dia, liberando sua liderança para focar exclusivamente em estratégia, tração e escala de receita.",
+      "pdf_pt_url": "produtos_gerados/AF-EDB46F-PT.pdf",
+      "titulo_en": "OpsPrompt AI: The Executive Prompt Framework for Business Process Automation & Operations",
+      "subtitulo_en": "Over 180 battle-tested Few-Shot and Chain-of-Thought prompts engineered for founders, COOs, and operators to scale output without increasing headcount.",
+      "preco_usd": 37.0,
+      "copy_en": "Businesses rarely fail from lack of ambition; they bleed out from operational friction, execution bottlenecks, and expensive leadership hours lost to administrative chaos. OpsPrompt AI is an enterprise-grade AI prompting framework built specifically for modern founders, COOs, agency owners, and operations leaders who demand maximum team output without inflating headcount. Forget amateurish internet prompt lists that yield generic advice. This system leverages advanced Prompt Engineering frameworks—including Chain-of-Thought multi-step reasoning, Few-Shot contextual exemplars, and strict XML constraints—to automate SOP documentation, audit internal operational bottlenecks, conduct runway simulations, and resolve cross-functional friction. OpsPrompt AI turns Claude and ChatGPT into your private senior operations partner, empowering you to eliminate manual drag, enforce accountability, and orchestrate a self-managing company built for rapid scale.",
+      "pdf_en_url": "produtos_gerados/AF-EDB46F-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "12/12/2026 18:55"
+    },
+    {
+      "id": "AF-33C5AF",
+      "nicho": "Print-on-Demand & Self-Publishing AI",
+      "titulo_pt": "KDP AI Engine: O Sistema Definitivo de Criação e Venda de Livros Infantis e Guias na Amazon KDP com Inteligência Artificial",
+      "subtitulo_pt": "Da validação de nicho lucrativo à geração de ilustrações consistentes no Midjourney e diagramação pronta para publicação em 48 horas.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você já percebeu como milhares de autores anônimos faturam de R$ 5.000 a R$ 30.000 todos os meses vendendo livros digitais e impressos sob demanda na Amazon KDP em escala global, sem precisar de estoque e sem investir fortunas em designers? O KDP AI Engine é o mapa de execução completo para quem quer construir um império de livros infantis, colorir e guias visuais altamente lucrativos. Enquanto a maioria das pessoas perde dias tentando criar imagens no Midjourney que nunca mantêm o mesmo personagem, este guia entrega os parâmetros exatos (--cref, --sref, seeds e prompts de iluminação) para produzir narrativas visuais impecáveis. Você aprenderá a minerar palavras-chave com baixa concorrência e alto volume de busca nos Estados Unidos, Europa e Brasil, estruturar manuscritos pedagógicos que encantam pais e educadores, e diagramar tudo no Canva ou InDesign com margens precisas para aprovação imediata no KDP. Transforme a IA na sua editora autônoma e crie ativos digitais que geram royalties perpétuos em dólar e euro na sua conta bancária todos os meses.",
+      "pdf_pt_url": "produtos_gerados/AF-33C5AF-PT.pdf",
+      "titulo_en": "KDP AI Engine: The Complete Blueprint to Publishing Profitable Children's & Illustrated Books on Amazon KDP with AI",
+      "subtitulo_en": "Discover untapped low-competition niches, generate consistent character illustrations with Midjourney v6, and publish global bestsellers in 48 hours.",
+      "preco_usd": 27.0,
+      "copy_en": "Did you know ordinary solopreneurs are quietly generating $3,000 to $12,000 every single month in pure royalties on Amazon KDP without drawing a single sketch or holding physical inventory? The KDP AI Engine is your direct, no-fluff playbook to build an automated publishing portfolio of children's picture books, bedtime stories, and illustrated activity books. Stop wasting hours struggling with random AI outputs that change character faces every prompt. This system provides the exact prompt engineering architectures, Midjourney v6 parameters (--cref, --sref, style weightings), and print-ready layout workflows needed to produce studio-grade books at scale. You will discover how to identify high-margin search queries in the US and European marketplaces, write captivating age-appropriate storylines with structured LLMs, and format interior and cover files with perfect bleed dimensions for instant KDP approval. Start building royalty-producing digital assets that sell around the clock on the world's largest marketplace.",
+      "pdf_en_url": "produtos_gerados/AF-33C5AF-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "12/12/2026 18:55"
+    },
     {
       "id": "AF-D985E9",
       "nicho": "Micro-SaaS Playbooks",
