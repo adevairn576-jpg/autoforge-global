@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "13/12/2026 10:02:16",
+  "ultima_atualizacao_brt": "13/12/2026 18:50:23",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-EEADCC",
+      "nicho": "AI Prompts for Business & Automation",
+      "titulo_pt": "Agentic AI Playbook: O Guia Prático de Força de Trabalho Sintética e Automação de Negócios",
+      "subtitulo_pt": "Aprenda a arquitetar, configurar e orquestrar equipes de agentes autônomos de IA para prospecção, pesquisa de mercado e operações 24/7.",
+      "preco_brl": 97.0,
+      "copy_pt": "O uso de inteligência artificial corporativa mudou radicalmente: fazer perguntas básicas em janelas de chat já não gera vantagem competitiva. A verdadeira revolução lucrativa reside na criação de 'Forças de Trabalho Sintéticas' — redes de agentes de IA especializados que colaboram entre si para executar pipelines complexos de ponta a ponta sem intervenção humana constante. O Agentic AI Playbook é o mapa prático definitivo para fundadores, operadores e consultores que desejam automatizar inteligência competitiva, geração de leads enriquecidos, criação de relatórios analíticos e atendimento B2B avançado. Combinando arquiteturas de prompts determinísticos, ferramentas visuais de orquestração como n8n e modelos de linguagem de ponta, este material entrega os templates, scripts e diagramas exatos para você implantar múltiplos agentes autônomos na sua operação comercial hoje mesmo, reduzindo custos operacionais enquanto escala a velocidade do seu negócio.",
+      "pdf_pt_url": "produtos_gerados/AF-EEADCC-PT.pdf",
+      "titulo_en": "Agentic AI Playbook: The Complete Guide to Deploying Autonomous AI Teams for Modern Business",
+      "subtitulo_en": "Architect, prompt, and orchestrate cooperative multi-agent AI workflows that run research, lead qualification, and operations 24/7.",
+      "preco_usd": 39.0,
+      "copy_en": "Simple conversational chat prompts are no longer enough to build an unfair market advantage. The frontier of high-leverage profitability belongs to businesses orchestrating 'Synthetic Workforces'—collaborative clusters of specialized AI agents designed to execute end-to-end multi-step tasks without human hand-holding. The Agentic AI Playbook is the definitive strategic blueprint for creators, agency owners, and operators ready to harness autonomous systems. Inside, you will discover battle-tested frameworks for deploying multi-agent architectures that mine intelligence, enrich prospect databases, conduct technical competitive audits, and draft high-converting proposals on autopilot. Packed with copy-paste prompt structures, n8n automation blueprints, and JSON schema protocols, this playbook bridges the gap between frontier AI theory and undeniable bottom-line growth. Build your automated organization today.",
+      "pdf_en_url": "produtos_gerados/AF-EEADCC-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "13/12/2026 18:50"
+    },
+    {
+      "id": "AF-DD9372",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "DeepWork OS: O Sistema Notion de Hiperfoco, Gestão de Energia e Execução Implacável",
+      "subtitulo_pt": "Elimine a fadiga de decisão e construa uma rotina blindada de alta performance com a arquitetura digital definitiva baseada em neurociência.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você termina o dia exausto, sentindo que apagou incêndios o tempo todo, mas sem avançar nos seus projetos mais cruciais? A maioria dos profissionais modernos sofre de dispersão crônica de atenção causada por excesso de abas abertas, notificações contínuas e listas de tarefas desestruturadas. O DeepWork OS não é apenas mais um template bonitinho do Notion: é um sistema neurofuncional de produtividade projetado para converter intenção em tração tangível. Com painéis interligados de Time Blocking, Matriz de Priorização por Impacto Cognitivo, Rastreador de Ritmo Circadiano e Repositório Central de Projetos, você terá um segundo cérebro focado exclusivamente em produzir resultados de alto valor. Pare de ser refém da procrastinação algorítmica e instale hoje mesmo a infraestrutura que os top 1% de fundadores e executivos utilizam para executar com precisão cirúrgica sem esgotamento mental.",
+      "pdf_pt_url": "produtos_gerados/AF-DD9372-PT.pdf",
+      "titulo_en": "DeepWork OS: The Neuroscience-Backed Notion Productivity & Focus Engine",
+      "subtitulo_en": "Eliminate cognitive fatigue, master deliberate execution, and streamline high-output workflows with an executive Notion architecture.",
+      "preco_usd": 27.0,
+      "copy_en": "Are you constantly busy yet feeling like you never actually complete your most transformative work? Modern knowledge workers, solopreneurs, and engineers are under siege by endless context-switching, digital clutter, and shallow tasks that drain creative energy. DeepWork OS is an executive-grade operating system built inside Notion, engineered specifically to translate high-stakes goals into relentless daily execution. Backed by cognitive psychology and flow-state science, it delivers an airtight workspace combining Intentional Time-Boxing, an Asynchronous Project Hub, Energy-Aligned Task Routers, and an Automated Daily Shutdown sequence. Say goodbye to scattered notes, broken to-do apps, and burnout-inducing days. Download the framework trusted by ambitious founders worldwide to reclaim 15+ hours of lost focus every week.",
+      "pdf_en_url": "produtos_gerados/AF-DD9372-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "13/12/2026 18:50"
+    },
     {
       "id": "AF-48B4CE",
       "nicho": "Micro-SaaS Playbooks",
