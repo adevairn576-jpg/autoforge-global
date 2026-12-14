@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "14/12/2026 10:42:29",
+  "ultima_atualizacao_brt": "14/12/2026 18:49:07",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-2AB821",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "RunwayOS: O Sistema Operacional de Fluxo de Caixa e Planejamento Financeiro para Solopreneurs no Notion",
+      "subtitulo_pt": "Monitore faturamento multimoeda, calcule seu runway exato e gerencie lucros líquidos sem planilhas complexas ou softwares caros.",
+      "preco_brl": 67.0,
+      "copy_pt": "A maioria dos freelancers, criadores de conteúdo e fundadores de micro-negócios comete o mesmo erro fatal: misturar contas pessoais com faturamento da empresa e não ter clareza de quantos meses de vida o negócio possui em caixa. Softwares tradicionais de contabilidade são excessivamente burocráticos, caros e pensados para grandes corporações, enquanto planilhas comuns quebram facilmente. O RunwayOS é o template e sistema operacional definitivo construído no Notion, desenhado para quem fatura em múltiplas moedas (BRL, USD, EUR) e precisa de clareza financeira implacável em tempo real. Com fórmulas dinâmicas avançadas do Notion 2.0, o RunwayOS calcula automaticamente seu Burn Rate mensal, seu Runway restante em meses, a provisão recomendada para tributos e o pró-labore seguro para retirada. Assuma o controle matemático do seu negócio e durma em paz sabendo exatamente para onde cada centavo está indo.",
+      "pdf_pt_url": "produtos_gerados/AF-2AB821-PT.pdf",
+      "titulo_en": "RunwayOS: The Complete Cash Flow & Financial Operating System in Notion for Solopreneurs",
+      "subtitulo_en": "Track multi-currency revenue, calculate exact runway, and predict net profitability without complex accounting software.",
+      "preco_usd": 29.0,
+      "copy_en": "Stop flying blind with your business finances. Most digital solopreneurs, indie hackers, and remote consultants bleed cash through forgotten subscriptions and panic over tax season because they rely on clunky spreadsheets or overpriced enterprise accounting apps. RunwayOS is an all-in-one financial operating system built natively in Notion using modern Formulas 2.0. Built specifically for modern global operators earning across USD, EUR, and GBP, RunwayOS delivers real-time visibility into your exact Monthly Burn Rate, Net Profit Margins, and Remaining Cash Runway in days and months. Eliminate messy spreadsheets, automate tax allocations, set up disciplined founder dividend rules, and scale your one-person empire with military-grade financial clarity.",
+      "pdf_en_url": "produtos_gerados/AF-2AB821-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "14/12/2026 18:49"
+    },
+    {
+      "id": "AF-E7C261",
+      "nicho": "Print-on-Demand Design Guides",
+      "titulo_pt": "StickerVault AI: O Guia Definitivo de Prompts Midjourney para Adesivos, Cliparts e Print-on-Demand",
+      "subtitulo_pt": "Gere ilustrações vetoriais, pacotes de adesivos e artes digitais de altíssima conversão para Etsy, Shopify e Redbubble sem precisar desenhar.",
+      "preco_brl": 49.9,
+      "copy_pt": "Você está cansado de gastar horas tentando criar produtos digitais que ninguém compra? O mercado de adesivos digitais, clipart bundles e produtos de Print-on-Demand movimenta bilhões de dólares todos os anos no Etsy, Amazon KDP e Gumroad. Com o StickerVault AI, você terá acesso imediato a uma engenharia reversa completa dos prompts Midjourney v6 mais lucrativos do mercado. Aprenda a controlar estilo, paleta de cores pastel, traços limpos die-cut, contornos vetoriais e fundo transparente com parâmetros exatos (--v 6.0, --s, --c). Pare de gerar imagens genéricas e comece a criar coleções comerciais inteiras em minutos. Além dos templates de prompts prontos para copiar e colar, você recebe o fluxo exato de pós-produção: como upscalar em 4K, vetorizar gratuitamente e empacotar produtos prontos para download com margens de 95% de lucro líquido.",
+      "pdf_pt_url": "produtos_gerados/AF-E7C261-PT.pdf",
+      "titulo_en": "StickerVault AI: The Complete Midjourney & Vector Graphic Prompt System for Etsy & KDP Dominance",
+      "subtitulo_en": "Generate flawless vector-style stickers, clipart bundles, and high-margin digital downloads ready to sell on global marketplaces.",
+      "preco_usd": 24.0,
+      "copy_en": "Turn AI into a digital asset manufacturing engine. While most creators waste hours with generic prompts producing low-resolution, unsellable images, top Etsy and Gumroad sellers are cashing in daily on vector sticker packs, planner clipart, and print-on-demand merch. StickerVault AI is your step-by-step masterclass and production library containing over 100+ proven, commercially tested Midjourney v6 prompt recipes. Learn how to dictate clean vector strokes, die-cut borders, transparent-ready backgrounds, and cohesive aesthetic colorways with mathematical precision. You will also master the exact post-production stack: lossless upscaling to 300 DPI, one-click vectorization, and creating irresistible product mockups that command premium price points in US and European markets. Instant download, lifetime updates, and pure actionable leverage.",
+      "pdf_en_url": "produtos_gerados/AF-E7C261-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "14/12/2026 18:49"
+    },
     {
       "id": "AF-FC713A",
       "nicho": "Notion Productivity Systems",
