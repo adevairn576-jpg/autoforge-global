@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "14/12/2026 18:49:07",
+  "ultima_atualizacao_brt": "15/12/2026 18:57:11",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-6832FA",
+      "nicho": "AI Prompts for Business & Outbound",
+      "titulo_pt": "Outbound AI: O Playbook Definitivo de Cold Email e Prospecção B2B com Inteligência Artificial",
+      "subtitulo_pt": "O arsenal prático de prompts avançados, raspagem inteligente e sequências de e-mail frio para lotar sua agenda com clientes de alto ticket.",
+      "preco_brl": 87.0,
+      "copy_pt": "Mandar 500 mensagens genéricas no LinkedIn ou disparar listas frias compradas não funciona mais em 2024. Os tomadores de decisão bloqueiam e-mails vazios em segundos. O Outbound AI entrega a você o exato método para transformar modelos de linguagem como GPT-4 e Claude 3.5 Sonnet em uma equipe de desenvolvimento de vendas 24/7. Você aprenderá a alimentar a IA com perfis de clientes ideais (ICP), minerar sinais de compra em tempo real, enriquecer dados empresariais e gerar aberturas ultra-personalizadas que parecem ter exigido horas de pesquisa individual. Inclui dezenas de prompts de copywriting 'preencha-os-espaços', sequências de acompanhamento de 4 etapas e frameworks de quebra de objeções que elevam taxas de resposta para mais de 28%. O método definitivo para agências, consultores e fundadores B2B.",
+      "pdf_pt_url": "produtos_gerados/AF-6832FA-PT.pdf",
+      "titulo_en": "Outbound AI: The Autonomous Cold Outreach & B2B Pipeline Playbook",
+      "subtitulo_en": "The end-to-end framework of high-context AI prompts, intent-driven scraping, and cold email sequences that book high-ticket sales calls on autopilot.",
+      "preco_usd": 29.0,
+      "copy_en": "Blasting 1,000 spammy outreach templates is dead. Enterprise buyers spot generic templates instantly and send them straight to spam. Outbound AI gives you the complete blueprint to transform modern AI models like Claude 3.5 Sonnet and GPT-4 into an autonomous B2B sales development engine. Discover how to program AI with hyper-specific ICP frameworks, extract live buyer signals from open web databases, and produce custom-tailored icebreakers that read as if you researched the prospect for hours. Packed with production-grade prompt templates, 4-stage follow-up architectures, and objection-crushing reply models designed to hit 25%+ reply rates. Stop guessing and start scaling predictable B2B sales pipelines today.",
+      "pdf_en_url": "produtos_gerados/AF-6832FA-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "15/12/2026 18:57"
+    },
+    {
+      "id": "AF-7E4266",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "DeepWork OS: O Sistema Definitivo de Hiperfoco e Gestão de Metas no Notion",
+      "subtitulo_pt": "A estrutura comprovada para eliminar distrações, blindar sua agenda e executar semanas de trabalho em dias com protocolos de fluxo profundo.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você já terminou um dia de 10 horas sentindo que não avançou um milímetro em seus projetos mais lucrativos? A verdade desconfortável é que a maioria dos profissionais vive refém de tarefas superficiais, notificações caóticas e listas infinitas de to-do que apenas drenam energia mental. O DeepWork OS não é apenas mais um template bonitinho de Notion: é uma arquitetura cognitiva baseada em neurociência e nas práticas dos fundadores mais produtivos do Vale do Silício. Com ele, você organiza seus objetivos trimestrais em sprints cirúrgicos, blinda blocos invioláveis de foco profundo, automatiza a revisão semanal de progresso e centraliza recursos com zero fricção. Pare de trocar tempo por cansaço. Instale hoje um painel de comando profissional que transforma intenção em execução de alto impacto.",
+      "pdf_pt_url": "produtos_gerados/AF-7E4266-PT.pdf",
+      "titulo_en": "DeepWork OS: The High-Performance Notion Operating System for Relentless Focus",
+      "subtitulo_en": "The battle-tested digital workspace engineered to eliminate digital friction, shield your attention, and compress weeks of output into days.",
+      "preco_usd": 27.0,
+      "copy_en": "Are you working 10-hour days only to realize you made zero real progress on needle-moving revenue projects? The hidden culprit is context-switching and superficial work disguised as productivity. DeepWork OS is not an aesthetic digital planner; it is an executive cognitive architecture built around neuro-productivity and the daily operating models of elite tech founders. Inside this Notion workspace, you will find unified goal engines, distraction-shielded focus hubs, daily priority filters, and automated sprint retrospectives. It eliminates decision fatigue and forces you to execute exclusively on high-leverage outputs. Stop drowning in reactive notifications and start shipping high-value work with absolute clarity.",
+      "pdf_en_url": "produtos_gerados/AF-7E4266-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "15/12/2026 18:57"
+    },
     {
       "id": "AF-2AB821",
       "nicho": "Notion Productivity Systems",
