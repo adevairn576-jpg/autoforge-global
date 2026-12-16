@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "15/12/2026 18:57:11",
+  "ultima_atualizacao_brt": "16/12/2026 18:26:57",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-88F50A",
+      "nicho": "Print-on-Demand & AI Design Guides",
+      "titulo_pt": "PatternCraft AI: O Guia Definitivo de Prompts Midjourney para Estampas Seamless, Stickers e Papelaria Digital",
+      "subtitulo_pt": "Domine as fórmulas de prompts, parâmetros avançados e técnicas de repetição perfeita no Midjourney v6 para faturar vendendo arquivos digitais no Etsy, Creative Fabrica e POD.",
+      "preco_brl": 47.9,
+      "copy_pt": "O mercado global de produtos digitais imprimíveis e Print-on-Demand está vivenciando uma corrida do ouro para criadores que sabem usar Inteligência Artificial com precisão técnica. A grande maioria das pessoas tenta criar designs no Midjourney e falha porque obtém bordas cortadas, estampas que não encaixam perfeitamente e resolução insuficiente para impressão profissional. O PatternCraft AI é o manual definitivo e prático que resolve exatamente isso. Você vai dominar a sintaxe exata do parâmetro --tile, modificadores de iluminação, harmonização de paletas de cores boho, vintage e infantis, além da criação de pacotes de adesivos vetoriais em estilo die-cut com fundo branco limpo. Aprenda o fluxo completo: da ideação de nichos quentes no Etsy à geração no Midjourney v6, passando pelo upscale sem perda de qualidade até o empacotamento de kits digitais prontos para download imediato. Pare de tentar adivinhar palavras-chave e comece a produzir coleções comerciais de alto padrão em minutos.",
+      "pdf_pt_url": "produtos_gerados/AF-88F50A-PT.pdf",
+      "titulo_en": "PatternCraft AI: The Midjourney v6 Master Guide for Seamless Patterns, Stickers & Digital Paper",
+      "subtitulo_en": "Master precision prompt formulas, the --tile parameter, and lossless vector scaling to build high-margin digital asset shops on Etsy, Creative Market, and POD platforms.",
+      "preco_usd": 19.0,
+      "copy_en": "The global marketplace for printable digital downloads, seamless surface patterns, and print-on-demand merch is experiencing unprecedented demand, yet most creators waste hours struggling with blurry resolutions, misaligned repeating seams, and generic Midjourney outputs. PatternCraft AI is the definitive field guide engineered to turn Midjourney v6 into a commercial digital design factory. Inside, you will discover the exact syntax formulas, lighting tokens, and style parameters needed to generate flawless, edge-to-edge seamless patterns ready for textiles, wrapping paper, and scrapbooking. You will also learn the precise prompting codes for producing clean, isolated die-cut sticker bundles and vector-style clipart collections on crisp white backgrounds for effortless one-click transparent cutouts. We walk you through the end-to-end production pipeline: niche validation on Etsy, prompt generation, lossless 300 DPI AI upscaling, commercial packaging, and multi-platform listing optimization. Build a sustainable digital product shop with proven prompt blueprints.",
+      "pdf_en_url": "produtos_gerados/AF-88F50A-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "16/12/2026 18:26"
+    },
+    {
+      "id": "AF-7574AD",
+      "nicho": "Notion Productivity Systems & Startup Operations",
+      "titulo_pt": "VentureOS: O Sistema Operacional no Notion para Startups, Captação e Gestão de Equity",
+      "subtitulo_pt": "Estruture sua startup do zero: pipeline de investidores, data room, cap table dinâmico, OKRs trimestrais e gestão de produto em um único workspace centralizado.",
+      "preco_brl": 67.9,
+      "copy_pt": "Se você lidera uma startup ou projeto em estágio inicial, sabe o pesadelo que é dispersar métricas no Sheets, tarefas no Trello e anotações com investidores no Google Docs. O VentureOS foi arquitetado para eliminar o caos operacional dos fundadores. Este não é apenas mais um template superficial do Notion: é a mesma infraestrutura operacional utilizada por startups aceleradas no Vale do Silício e na América Latina para documentar processos, alinhar squads e conduzir rodadas de captação de investimento do Pré-Seed à Série A. Tenha acesso a um Investor CRM pré-configurado, modelo padronizado de Data Room pronto para due diligence de fundos de Venture Capital e Anjos, gerenciador de Cap Table com simulação de diluição e um sistema robusto de Sprint & Product Roadmap baseado na metodologia ágil. Automatize o acompanhamento de métricas cruciais como MRR, Churn, LTV e CAC sem planilhas quebradas. Ao adquirir hoje, você recebe também o guia de implementação detalhado e modelos de e-mails para prospecção fria de investidores.",
+      "pdf_pt_url": "produtos_gerados/AF-7574AD-PT.pdf",
+      "titulo_en": "VentureOS: The Complete Notion Operating System for Early-Stage Founders & Fundraising",
+      "subtitulo_en": "Scale your startup from day one: manage your investor pipeline, virtual data room, dynamic cap table, quarterly OKRs, and product roadmap in one unified workspace.",
+      "preco_usd": 27.0,
+      "copy_en": "Juggling messy investor spreadsheets, scattered product backlogs, and lost pitch deck links destroys founder momentum. VentureOS is the institutional-grade operational blueprint designed specifically for venture-backed founders and bootstrapped builders who need immediate clarity and speed. Engineered around the actual workflows used by top Silicon Valley and European accelerator alumni, VentureOS equips you with an end-to-end Investor Pipeline CRM, a production-ready Virtual Data Room (VDR) for strict VC due diligence, a dynamic Equity & Cap Table simulator, and an agile Sprint/Roadmap tracker. Stop wasting valuable hours stitching together disconnected productivity apps. Keep your co-founders accountable, impress prospective angel investors with institutional-level transparency, and track critical growth metrics—from MRR burn rate to customer acquisition velocity—directly inside Notion. Includes instant workspace clone access, a step-by-step setup handbook, and investor cold outreach pitch templates.",
+      "pdf_en_url": "produtos_gerados/AF-7574AD-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "16/12/2026 18:26"
+    },
     {
       "id": "AF-6832FA",
       "nicho": "AI Prompts for Business & Outbound",
