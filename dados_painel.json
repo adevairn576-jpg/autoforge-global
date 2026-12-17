@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "16/12/2026 18:26:57",
+  "ultima_atualizacao_brt": "17/12/2026 18:25:37",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-F25A41",
+      "nicho": "Personal Finance & Notion Systems",
+      "titulo_pt": "GlobalDividend OS: O Sistema Definitivo de Rastreamento de Dividendos Globais e Renda Passiva Multi-Moeda",
+      "subtitulo_pt": "Monitore ações, FIIs, REITs e ETFs pagadores em BRL, USD e EUR em um único dashboard financeiro automatizado",
+      "preco_brl": 79.9,
+      "copy_pt": "Construir uma máquina de dividendos exige clareza absoluta sobre o fluxo de caixa mensal, a taxa de reinvestimento (DRIP) e a distribuição cambial dos seus proventos. Gerenciar tudo isso em planilhas manuais e lentas é a receita perfeita para cometer erros fiscais e perder o controle dos rendimentos. O 'GlobalDividend OS' é o sistema operacional mais avançado já construído para investidores de renda passiva que operam em BRL, USD e EUR. Com uma arquitetura relacional e intuitiva, você consegue centralizar fundos imobiliários brasileiros, ações de dividendos dos EUA, REITs globais e ETFs europeus de distribuição em uma única tela executiva. Acompanhe seu Dividend Yield on Cost real, projete sua data de independência financeira (FIRE), rastreie datas de corte ('Ex-Date') e pagamentos futuros em um calendário automatizado. Pare de navegar em dezenas de corretoras diferentes e tenha o controle total do seu patrimônio gerador de renda passiva com visualização moderna, rápida e 100% personalizável.",
+      "pdf_pt_url": "produtos_gerados/AF-F25A41-PT.pdf",
+      "titulo_en": "GlobalDividend OS: The Ultimate Multi-Currency Passive Income & Dividend Portfolio Tracker",
+      "subtitulo_en": "Consolidate Stocks, REITs, High-Yield Funds, and Dividend Growth Assets Across USD, EUR, and BRL into an Automated Wealth Engine",
+      "preco_usd": 29.0,
+      "copy_en": "If your investments are scattered across multiple global brokerages, foreign exchanges, and confusing spreadsheets, you are operating with blind spots. GlobalDividend OS is the definitive Notion-powered operating system engineered for income investors who demand institutional clarity over their passive cash flow. Built to natively handle multi-currency holdings (USD, EUR, BRL, GBP), this all-in-one system tracks your true Yield on Cost, models your forward 12-month dividend pipeline, calculates DRIP reinvestment acceleration, and projects your exact Financial Independence (FIRE) milestones. Ditch outdated manual spreadsheets. Get instant visibility on monthly payment schedules, sector exposure, dividend cut risks, and cross-border withholding taxes inside a sleek, responsive dashboard designed to scale your wealth effortlessly.",
+      "pdf_en_url": "produtos_gerados/AF-F25A41-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "17/12/2026 18:25"
+    },
+    {
+      "id": "AF-818A03",
+      "nicho": "Print-on-Demand Design Guides",
+      "titulo_pt": "EtsyVector AI: O Guia Estratégico de Prompts Midjourney v6 e SEO para Produtos Digitais e POD",
+      "subtitulo_pt": "Como criar coleções lucrativas de clipart, padrões contínuos e estampas sem saber desenhar e faturar em dólar no Etsy",
+      "preco_brl": 67.0,
+      "copy_pt": "Você já percebeu como lojas no Etsy faturam milhares de dólares todos os meses vendendo arquivos digitais simples como cliparts, estampas para camisetas e padrões sem costura (seamless patterns)? A grande barreira sempre foi a habilidade de desenhar e o domínio de softwares complexos como Illustrator e Photoshop. Mas o Midjourney v6 mudou as regras do jogo. Com o 'EtsyVector AI', você terá acesso à fórmula exata de engenharia de prompts técnicos focados em saídas vetoriais limpas, isolamento perfeito em fundo branco, paletas de cores em alta tendência comercial e parâmetros precisos de aspect ratio e estilização. Além disso, você aprenderá o método de vetorização rápida e upscale sem perda de qualidade para entregar arquivos em 300 DPI prontos para impressão. Pare de vender horas e crie ativos digitais perpétuos que vendem 24 horas por dia para clientes nos Estados Unidos e Europa. O pacote inclui matriz de palavras-chave para SEO no Etsy e checklist de validação de nichos sazonais.",
+      "pdf_pt_url": "produtos_gerados/AF-818A03-PT.pdf",
+      "titulo_en": "EtsyVector AI: Midjourney v6 Prompts & SEO Playbook for High-Volume Digital Downloads & POD",
+      "subtitulo_en": "Master Vector Prompts, Seamless Patterns, Upscaling, and Long-Tail Etsy SEO to Build a Scalable Passive Income Shop in USD",
+      "preco_usd": 27.0,
+      "copy_en": "Etsy buyers are spending millions on digital clipart bundles, seamless surface patterns, tumbler wraps, and POD graphics. If you've been struggling to create consistent, high-converting digital assets or don't know how to bypass the amateur look of typical AI outputs, EtsyVector AI is your definitive commercial playbook. Built specifically for Midjourney v6, this system reveals the precise prompt formulas required to generate crisp vector-style outputs, isolated backgrounds, and commercially viable colorways that customers love. More than just a prompt pack, this is an end-to-end operational pipeline: discover how to upscale images to 300 DPI, clean up cut lines for Cricut buyers, and dominate Etsy search using data-backed tag architecture and listing optimization. Unlock true digital leverage and generate high-margin royalties around the clock with zero inventory and automated fulfillment.",
+      "pdf_en_url": "produtos_gerados/AF-818A03-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "17/12/2026 18:25"
+    },
     {
       "id": "AF-88F50A",
       "nicho": "Print-on-Demand & AI Design Guides",
