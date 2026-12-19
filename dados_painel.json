@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "18/12/2026 09:39:27",
+  "ultima_atualizacao_brt": "19/12/2026 18:16:38",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-38AF47",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "SprintOS: O Sistema Operacional no Notion para Lançamento Ágil de Micro-Produtos em Ciclos de 7 Dias",
+      "subtitulo_pt": "A metodologia completa de execução ágil e template Notion para validar, estruturar e colocar produtos digitais no ar sem paralisia por análise.",
+      "preco_brl": 57.0,
+      "copy_pt": "Você já passou meses planejando um curso, ebook ou template para depois lançar com zero vendas? O problema não é sua capacidade de criação, mas sim a ausência de um framework ágil de escopo fechado. O SprintOS é um sistema de produtividade completo e testado construído no Notion, projetado exclusivamente para criadores solo, infoprodutores e operadores independentes que precisam transformar ideias dispersas em produtos digitais monetizados em ciclos de exatamente 7 dias. Com bancos de dados relacionais interligando Validação de Hipóteses, Backlog Priorizado por RICE Score, Kanban de Produção Diária e Hub de Ativos de Lançamento, você elimina o retrabalho e foca apenas no que move o ponteiro comercial. Menos teoria, zero over-engineering: apenas velocidade pura de validação e lançamento contínuo.",
+      "pdf_pt_url": "produtos_gerados/AF-38AF47-PT.pdf",
+      "titulo_en": "SprintOS: The 7-Day Agile Product Launch Notion System for Solopreneurs",
+      "subtitulo_en": "A complete agile execution framework and linked Notion workspace designed to turn messy ideas into validated, revenue-generating digital products in one-week sprints.",
+      "preco_usd": 24.0,
+      "copy_en": "Stop spending three months building digital products nobody wants. The real difference between struggling creators and top-tier indie operators is launch velocity. SprintOS is an end-to-end agile productivity ecosystem for Notion, custom-tailored for solo founders, creators, and digital product builders who want to conceptualize, build, and ship high-converting digital assets in focused 7-day sprint cycles. Featuring interconnected databases for Lean Validation, RICE Prioritization, Day-by-Day Sprint Boards, and Launch Marketing Hubs, SprintOS completely removes guesswork, analysis paralysis, and scope creep. Turn your Notion into an autonomous product incubator, ship every single week, and build a resilient multi-product portfolio that prints recurring revenue.",
+      "pdf_en_url": "produtos_gerados/AF-38AF47-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "19/12/2026 18:16"
+    },
+    {
+      "id": "AF-D6BB52",
+      "nicho": "AI Prompts for Business",
+      "titulo_pt": "AIOps Engine: O Framework de Operações Autônomas e Prompts Executivos para Agências e Consultorias",
+      "subtitulo_pt": "Elimine 20 horas semanais de gargalos operacionais transformando LLMs em analistas seniores de estratégia, briefing e suporte a clientes.",
+      "preco_brl": 67.0,
+      "copy_pt": "Você fundou seu negócio para gerar impacto e receita líquida, não para passar 14 horas por dia redigindo propostas comerciais, respondendo tickets redundantes e compilando relatórios manuais em planilhas. O AIOps Engine é um ecossistema pronto de engenharia de contexto avançada (Chain-of-Thought e Few-Shot Prompting) desenhado especificamente para donos de agências, consultores e prestadores de serviços B2B. Em vez de prompts superficiais de redes sociais, você recebe arquiteturas completas de comando executivo testadas para delegar onboarding de clientes, diagnóstico de negócios, produção de relatórios de performance e gestão de escopo. Implemente em menos de 45 minutos no Claude 3.5 Sonnet ou ChatGPT-4o e recupere seu tempo estratégico hoje.",
+      "pdf_pt_url": "produtos_gerados/AF-D6BB52-PT.pdf",
+      "titulo_en": "AIOps Engine: Executive AI Prompts & Autonomous Operations Playbook for Agency Founders",
+      "subtitulo_en": "Automate 20+ hours of client operations weekly with battle-tested Chain-of-Thought prompt systems and zero-overhead workflow architectures.",
+      "preco_usd": 27.0,
+      "copy_en": "Stop drowning in low-leverage agency operations, repetitive client summaries, and manual scope drafting. The AIOps Engine is a plug-and-play operational intelligence system engineered for digital agencies, B2B consultants, and fractional executives who demand enterprise-grade output from LLMs like Claude 3.5 Sonnet and GPT-4o. While most creators sell trivial one-sentence prompts, this playbook arms you with structured meta-prompt frameworks, self-auditing logic chains, and dynamic SOW generators that turn raw client meeting notes into polished deliverables in under two minutes. Stop acting as a full-time coordinator in your own business. Deploy the AIOps Engine and scale your client capacity without adding payroll overhead.",
+      "pdf_en_url": "produtos_gerados/AF-D6BB52-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "19/12/2026 18:16"
+    },
     {
       "id": "AF-03B861",
       "nicho": "Print-on-Demand Design Guides",
