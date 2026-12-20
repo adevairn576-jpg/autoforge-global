@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "20/12/2026 09:35:11",
+  "ultima_atualizacao_brt": "20/12/2026 18:30:57",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-8F6889",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "FounderOS: O Sistema Operacional no Notion para Gestão Ágil, OKRs e Alocação de Recursos em Startups",
+      "subtitulo_pt": "O framework all-in-one para fundadores solo e pequenas equipes alinharem visão estratégica, sprints de produto e controle financeiro de runway.",
+      "preco_brl": 79.9,
+      "copy_pt": "A maioria dos fundadores de startups e negócios digitais perde de 10 a 15 horas por semana alternando entre Trello, planilhas financeiras isoladas, notas caóticas e documentos perdidos no Google Drive. Essa fragmentação destrói o foco e acelera o esgotamento do caixa. O FounderOS é a solução definitiva: um sistema operacional centralizado e modular construído dentro do Notion para gerenciar toda a sua empresa em um único ambiente integrado. Baseado nas melhores práticas de Silicon Valley, como a metodologia OKR (Objectives and Key Results), sprints ágeis do Scrum e monitoramento cirúrgico de métricas SaaS (MRR, Churn, LTV e Runway), este template profissional transforma a execução caótica do dia a dia em um processo transparente e previsível. Chega de reuniões improdutivas de alinhamento ou surpresas desagradáveis no saldo bancário. O FounderOS entrega painéis executivos prontos para uso, dashboards para investidores, pipelines de recrutamento e hubs de documentação técnica. Implemente o sistema em menos de 30 minutos e impulsione o crescimento da sua startup com disciplina de classe mundial.",
+      "pdf_pt_url": "produtos_gerados/AF-8F6889-PT.pdf",
+      "titulo_en": "FounderOS: The Lean Startup Execution, OKR & Runway Operating System in Notion",
+      "subtitulo_en": "A unified workspace engineered for solo founders and modern teams to connect company vision, agile product sprints, and financial runway.",
+      "preco_usd": 39.0,
+      "copy_en": "Running an early-stage startup or digital venture is chaotic when your strategy lives in Google Docs, your tasks in Asana, and your financial projections in messy spreadsheets. Context-switching drains founder focus and masks fatal operational leaks. FounderOS is the ultimate Notion workspace designed to centralize and automate your entire company operations. Built on proven frameworks from Silicon Valley accelerators, this operating system integrates strategic Objective and Key Result (OKR) tracking, agile sprint cycles, team documentation, and real-time cash runway monitoring into a single synchronized hub. Say goodbye to alignment meetings that should have been an asynchronous update and stop worrying about sudden cash dry-ups. With FounderOS, you get pre-configured executive dashboards, automated sprint retrospectives, a centralized knowledge wiki, and investor-ready reporting templates. Install the entire system in under 15 minutes, eliminate operational debt, and direct 100% of your energy toward rapid product iteration and revenue growth.",
+      "pdf_en_url": "produtos_gerados/AF-8F6889-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "20/12/2026 18:30"
+    },
+    {
+      "id": "AF-5830E2",
+      "nicho": "Print-on-Demand Design Guides",
+      "titulo_pt": "VectorCrafter AI: O Guia Definitivo de Prompts Midjourney para Vetores, Stickers e Estampas de Alta Resolução",
+      "subtitulo_pt": "Aprenda a criar ilustrações vetoriais, designs de camisetas e padrões contínuos prontos para produção industrial no Printful, Etsy e Redbubble.",
+      "preco_brl": 67.9,
+      "copy_pt": "Se você vende em plataformas de Print-on-Demand ou marketplaces como Etsy e Creative Market, sabe que 90% dos designs gerados por inteligência artificial são inúteis para impressão física por causa de artefatos visuais, gradientes indesejados e baixa definição. O VectorCrafter AI resolve esse problema com uma metodologia cirúrgica de prompt engineering formulada especificamente para o Midjourney v6 e Niji 6. Você terá acesso imediato a mais de 150 fórmulas testadas que eliminam sombras sujas, produzem linhas limpas em fundo branco isolado e permitem vetorização perfeita em um clique no Illustrator ou Vectorizer.ai. Pare de desperdiçar horas editando detalhes manuais no Photoshop. Este playbook revela a sintaxe exata para estilos gráficos comerciais: linocut, pop art, flat vector, vintage badge e padrões seamless. Domine o pipeline profissional de criação, escalonamento para 300 DPI e publicação em escala global para transformar sua loja em uma operação lucrativa e altamente automatizada.",
+      "pdf_pt_url": "produtos_gerados/AF-5830E2-PT.pdf",
+      "titulo_en": "VectorCrafter AI: The Midjourney Architecture for Commercial Vectors, Stickers & Textile Patterns",
+      "subtitulo_en": "Master professional prompt formulas to generate clean vector art, apparel graphics, and seamless patterns ready for Etsy, Printful, and Merch by Amazon.",
+      "preco_usd": 27.0,
+      "copy_en": "Tired of AI-generated designs full of messy artifacts, blurry gradients, and unusable backgrounds that ruin your print-on-demand products? VectorCrafter AI is the battle-tested blueprint built specifically for digital creators, apparel brands, and print-on-demand store owners who demand crisp, commercial-grade vector assets. Developed across thousands of generations in Midjourney v6 and Niji 6, this system provides 150+ rigorously tested prompt recipes designed for effortless vectorization. You will learn the exact syntax to produce ultra-clean line work on pure white backgrounds, vintage badges, isometric stickers, and mathematically seamless tile patterns. Skip the endless trial-and-error and stop wasting hours fixing messy paths in Adobe Illustrator. VectorCrafter AI equips you with an industrial design workflow: from initial prompt composition to AI upscaling, 300 DPI output, and automated SEO tag structures that rank on Etsy and Amazon. Start launching high-converting collections in minutes and scale your digital asset revenue globally.",
+      "pdf_en_url": "produtos_gerados/AF-5830E2-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "20/12/2026 18:30"
+    },
     {
       "id": "AF-0A68CE",
       "nicho": "Print-on-Demand Design Guides",
