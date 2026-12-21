@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "20/12/2026 18:30:57",
+  "ultima_atualizacao_brt": "21/12/2026 18:27:24",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-E00E8F",
+      "nicho": "Notion Productivity Systems",
+      "titulo_pt": "CreatorOS Pro: O Sistema Operacional no Notion para Produção Multicanal e Gestão de Mídia",
+      "subtitulo_pt": "Centralize roteiros, produção de vídeo, patrocínios e fluxo de caixa de conteúdo em um ecossistema integrado e minimalista.",
+      "preco_brl": 49.9,
+      "copy_pt": "Produzir conteúdo consistente em múltiplas plataformas enquanto você tenta gerenciar prazos, propostas de marcas parceiras e métricas de audiência é uma receita certa para o esgotamento mental. Criadores profissionais não dependem de força de vontade: eles operam com sistemas estruturados. O CreatorOS Pro é a arquitetura definitiva desenvolvida no Notion para unificar todo o ciclo de vida da sua mídia digital em um único painel executivo. Esqueça anotações espalhadas, ideias perdidas no bloco de notas do celular e contratos esquecidos na caixa de entrada. Com bancos de dados relacionais pré-configurados para gerenciamento de ideias, calendário editorial inteligente, controle de entregas patrocinadas (CRM de Marcas) e rastreamento financeiro em tempo real, este template profissional transforma criadores desorganizados em operações de mídia digitais enxutas, altamente previsíveis e preparadas para faturar alto.",
+      "pdf_pt_url": "produtos_gerados/AF-E00E8F-PT.pdf",
+      "titulo_en": "CreatorOS Pro: The Ultimate Notion Operating System for High-Output Solo Media Creators",
+      "subtitulo_en": "Streamline multi-platform publishing, sponsor pipelines, asset management, and content cash flow inside an all-in-one Notion workspace.",
+      "preco_usd": 24.0,
+      "copy_en": "Running a multi-platform media operation as a solo creator is overwhelming when your workflows are scattered across random notes apps, messy spreadsheets, and forgotten email threads. The top one percent of digital creators do not rely on raw motivation; they rely on bulletproof organizational infrastructure. CreatorOS Pro is an advanced, beautifully minimalist Notion workspace engineered to run your entire content business from a single executive dashboard. From atomic idea capture and frictionless scripting workflows to a full-fledged sponsor CRM pipeline and multi-currency revenue trackers, CreatorOS Pro eliminates administrative chaos so you can focus entirely on high-leverage creative output. Fully customizable, optimized for both desktop and mobile devices, and pre-loaded with plug-and-play workflows built for YouTube, Substack, LinkedIn, X, and Instagram creators ready to scale their media empire.",
+      "pdf_en_url": "produtos_gerados/AF-E00E8F-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "21/12/2026 18:27"
+    },
+    {
+      "id": "AF-89FBF4",
+      "nicho": "Micro-SaaS & AI Engineering",
+      "titulo_pt": "MicroSaaS LaunchKit: O Blueprint Definitivo de Validação, Desenvolvimento Rápido e Monetização de Apps de IA",
+      "subtitulo_pt": "Construa, lance e monetize ferramentas lucrativas de IA em menos de 10 dias usando arquitetura sem código e APIs modernas.",
+      "preco_brl": 67.0,
+      "copy_pt": "Seja sincero: quantas ideias geniais de software você já engavetou porque achou que precisava de seis meses de programação, uma equipe cara ou milhares de dólares de investimento? O mercado de Micro-SaaS mudou para sempre. Hoje, com a orquestração certa de APIs de ponta (OpenAI, Anthropic Claude, Perplexity) aliada a plataformas no-code e headless (Bubble, FlutterFlow, Supabase), você pode criar um utilitário focado em resolver uma única dor crítica e começar a faturar em moeda forte em questão de dias. O MicroSaaS LaunchKit não é teoria acadêmica: é o roteiro cirúrgico, testado no campo de batalha, que mostra o passo a passo exato desde a identificação de nichos B2B mal atendidos até o design da arquitetura, precificação de assinaturas recorrentes e estratégias de aquisição orgânica via plataformas de desenvolvedores e SEO programático. Pare de construir produtos complexos que ninguém pediu. Descubra a metodologia enxuta para transformar pequenos utilitários de IA em motores automáticos de fluxo de caixa em reais e dólares.",
+      "pdf_pt_url": "produtos_gerados/AF-89FBF4-PT.pdf",
+      "titulo_en": "MicroSaaS LaunchKit: The Complete Blueprint to Build, Validate & Scale Profitable AI Wrappers in 10 Days",
+      "subtitulo_en": "Turn simple OpenAI, Claude & Supabase integrations into recurring revenue streams without writing thousands of lines of code.",
+      "preco_usd": 29.0,
+      "copy_en": "The traditional software playbook is officially dead. You no longer need a venture-backed balance sheet, six months of sleepless engineering, or a Silicon Valley pedigree to launch a highly profitable digital product. Modern solo operators are generating $3k to $15k per month in recurring revenue by building focused, single-purpose AI wrappers and vertical tools that automate niche business operations. The MicroSaaS LaunchKit gives you the exact blueprint to engineer, launch, and monetize micro-solutions targeting English-speaking global markets. Learn how to pinpoint friction points inside professional workflows, connect scalable visual development environments with powerful LLM endpoints, set up churn-proof subscription billing on Stripe and Lemon Squeezy, and deploy programmatic distribution channels. This is not high-level conceptual fluff; it is a battle-tested execution operating manual designed for developers, designers, and non-technical builders who want to launch assets that print revenue while they sleep.",
+      "pdf_en_url": "produtos_gerados/AF-89FBF4-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "21/12/2026 18:27"
+    },
     {
       "id": "AF-8F6889",
       "nicho": "Notion Productivity Systems",
