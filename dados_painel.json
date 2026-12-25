@@ -1,13 +1,49 @@
 {
   "admin": "adevairn576@gmail.com",
   "pix_key": "47996447269",
-  "ultima_atualizacao_brt": "25/12/2026 09:39:27",
+  "ultima_atualizacao_brt": "25/12/2026 18:23:14",
   "integracoes": {
     "gumroad_global_usd": "Conectado ao Gumroad (HTTP 401)",
     "lemonsqueezy_global_usd": "Configure LEMONSQUEEZY_API_KEY nos Secrets (Global USD/EUR)",
     "kiwify_brasil_brl": "Configure KIWIFY_CLIENT_SECRET e KIWIFY_ACCOUNT_ID nos Secrets"
   },
   "produtos": [
+    {
+      "id": "AF-1C3DC2",
+      "nicho": "Personal Finance Trackers & Notion Systems",
+      "titulo_pt": "DividendOS: O Sistema de Engenharia Patrimonial e Renda Passiva Global",
+      "subtitulo_pt": "O workspace definitivo no Notion para rastrear dividendos em Dólar e Real, mitigar bitributação internacional e projetar independência financeira com precisão matemática",
+      "preco_brl": 49.9,
+      "copy_pt": "Controlar investimentos em planilhas dispersas ou apps engessados mantém você cego para os custos ocultos que corroem seu patrimônio: o arraste fiscal internacional, o custo de oportunidade cambial e a ilusão do Yield nominal sem crescimento real. O DividendOS é um sistema institucional desenvolvido no Notion, desenhado para investidores sérios que constroem patrimônio multi-moeda. Com bancos de dados relacionais avançados, fórmulas de reinvestimento DRIP (Dividend Reinvestment Plan), controle de retenção de imposto na fonte (Withholding Tax / W-8BEN) e projeções automáticas de Safe Withdrawal Rate (SWR), você terá o mesmo nível de clareza analítica utilizado por Family Offices globais para acelerar o efeito bola de neve da renda passiva.",
+      "pdf_pt_url": "produtos_gerados/AF-1C3DC2-PT.pdf",
+      "titulo_en": "DividendOS: The Global Passive Income & Wealth Architecture for Notion",
+      "subtitulo_en": "Track multi-currency dividend cashflow, eliminate cross-border tax drag, and project your financial independence timeline with an institutional Notion workspace",
+      "preco_usd": 19.0,
+      "copy_en": "Generic finance apps and fragmented spreadsheets hide the silent killers of compounding wealth: cross-border tax drag, foreign exchange decay, and nominal dividend yield illusions. DividendOS is an institutional-grade Notion architecture engineered for ambitious international investors building resilient, multi-currency cashflow machines. Featuring relational database mechanics, automated DRIP compounding models, foreign withholding tax (W-8BEN vs. UCITS) calculators, and dynamic Safe Withdrawal Rate (SWR) forecasting, DividendOS provides the analytical clarity of a high-end family office right inside your workspace. Take total ownership of your wealth, track every cent of recurring yield, and reach escape velocity faster.",
+      "pdf_en_url": "produtos_gerados/AF-1C3DC2-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "25/12/2026 18:23"
+    },
+    {
+      "id": "AF-7F4268",
+      "nicho": "AI Prompts & Autonomous Systems",
+      "titulo_pt": "AgentOS: O Blueprint de Agentes Autônomos de IA e Workflows Multi-Modelos",
+      "subtitulo_pt": "Como orquestrar enxames de agentes de IA com Claude 3.5 Sonnet, n8n e OpenAI para automatizar prospecção B2B, análise de dados e criação de conteúdo sem programar",
+      "preco_brl": 67.9,
+      "copy_pt": "Você ainda está usando o ChatGPT como uma máquina de perguntas e respostas isolada? Enquanto a maioria dos profissionais perde horas digitando prompts manuais todos os dias, a nova elite digital opera com Agentes Autônomos de IA: sistemas interconectados que recebem um objetivo macro, planejam sub-tarefas, navegam na web, manipulam bancos de dados e executam operações comerciais completas em segundo plano. O AgentOS entrega os playbooks exatos, templates prontos de automação no n8n e arquiteturas de prompts com raciocínio encadeado (Chain-of-Thought e ReAct) para transformar seu negócio individual em uma empresa operada por dezenas de especialistas digitais 24/7. Elimine o trabalho repetitivo, reduza sua folha operacional a zero e concentre-se apenas no fechamento de negócios e na estratégia.",
+      "pdf_pt_url": "produtos_gerados/AF-7F4268-PT.pdf",
+      "titulo_en": "AgentOS: The Autonomous AI Multi-Agent Blueprint for Solopreneurs",
+      "subtitulo_en": "Deploy production-ready multi-agent workflows using Claude 3.5 Sonnet, n8n, and OpenAI to automate B2B outbound prospecting, deep research, and content ops without writing code",
+      "preco_usd": 27.0,
+      "copy_en": "Stop treating generative AI as a glorified chat box. While amateur creators copy-paste prompts all day, top-tier operators deploy Autonomous Multi-Agent Swarms: interconnected AI systems that take a high-level outcome, self-delegate subtasks, scrape real-time intelligence, query vector databases, and execute mission-critical operations while they sleep. AgentOS is your definitive blueprint for building a frictionless, one-person corporate infrastructure. You get plug-and-play n8n workflow JSONs, advanced Chain-of-Thought (CoT) and ReAct prompt frameworks, and multi-model routing protocols designed to slash operational overhead to zero. Scale your output by 10x without hiring a single employee.",
+      "pdf_en_url": "produtos_gerados/AF-7F4268-EN-USD.pdf",
+      "gumroad_url": "",
+      "gumroad_status": "Conectado ao Gumroad (HTTP 401)",
+      "ciclo": "Ciclo 18:00 PM (BRT)",
+      "criado_em_brt": "25/12/2026 18:23"
+    },
     {
       "id": "AF-0A83A8",
       "nicho": "Personal Finance Trackers",
